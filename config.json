@@ -1,0 +1,54 @@
+{
+  "per_section": 20,
+  "year": "all",
+  "month": "all",
+  "verified_only": false,
+  "country": "sa",
+  "language": "ar",
+  "categories": [
+    {
+      "id": "water",
+      "name": "مقات حرارية للماء",
+      "queries": ["smart water bottle temperature display", "insulated water tumbler LED temperature", "مطارة ماء حرارية ذكية"]
+    },
+    {
+      "id": "coffee",
+      "name": "مقات حرارية للقهوة",
+      "queries": ["self heating coffee mug", "smart coffee mug temperature control", "مق قهوة حراري ذكي"]
+    },
+    {
+      "id": "ceramic",
+      "name": "أكواب سيراميك حديثة",
+      "queries": ["modern ceramic mug new design", "aesthetic ceramic coffee cup", "كوب سيراميك تصميم حديث"]
+    }
+  ],
+  "sites": [
+    { "id": "amazon", "name": "أمازون", "source": "google_shopping", "match": ["amazon"] },
+    { "id": "noon", "name": "نون", "source": "google_shopping", "match": ["noon"] },
+    { "id": "trendyol", "name": "ترنديول", "source": "google_shopping", "match": ["trendyol"] },
+    { "id": "aliexpress", "name": "علي إكسبرس", "source": "aliexpress_api", "match": ["aliexpress"] },
+    {
+      "id": "alibaba",
+      "name": "علي بابا",
+      "source": "apify",
+      "match": ["alibaba"],
+      "actor": "",
+      "input": { "search": "{query}", "maxItems": 40 },
+      "fields": {
+        "title": "title",
+        "price": "price",
+        "image": "image",
+        "url": "url",
+        "store": "supplierName",
+        "verified": "verifiedSupplier",
+        "orders": "orders",
+        "features": "attributes"
+      }
+    },
+    { "id": "saudi", "name": "المتاجر السعودية (سلة، زد وغيرها)", "source": "google_shopping", "catch_all": true }
+  ],
+  "alibaba_match": {
+    "enabled": true,
+    "per_category": 8
+  }
+}

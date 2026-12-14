@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>رادار المنتجات الجديدة</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f6f5f2;--card:#fff;--ink:#1d1d1b;--mute:#6b6a66;--line:#e6e3dc;--accent:#0f766e;--accent2:#e8f3f1;--warn:#b45309;--new:#dc2626;--gold:#a16207}
+*{box-sizing:border-box}
+body{margin:0;font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;background:var(--bg);color:var(--ink);font-size:15px}
+a{color:inherit}
+header{position:sticky;top:0;z-index:5;background:rgba(246,245,242,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.bar{max-width:1280px;margin:auto;padding:12px 16px;display:flex;gap:12px;align-items:center;flex-wrap:wrap}
+h1{font-size:20px;margin:0;flex:1}
+.sub{color:var(--mute);font-size:12px;font-weight:400;display:block}
+button,.btn{font:inherit;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 14px;cursor:pointer}
+button.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+button:disabled{opacity:.6;cursor:wait}
+main{max-width:1280px;margin:auto;padding:16px}
+.summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-bottom:16px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px}
+.kpi b{font-size:26px;display:block}
+.kpi small{color:var(--mute)}
+.verdict{background:var(--accent2);border-color:#cfe6e2}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;margin-bottom:12px}
+.tab{white-space:nowrap}
+.tab.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.tools{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-bottom:12px;color:var(--mute);font-size:13px}
+select,input,textarea{font:inherit;border:1px solid var(--line);border-radius:8px;padding:6px 8px;background:#fff}
+section.site{margin:18px 0 26px}
+.site-h{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin-bottom:10px}
+.site-h h3{margin:0;font-size:17px}
+.site-h .meta{color:var(--mute);font-size:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative}
+.card .img{display:block;aspect-ratio:1;background:#f0eee9}
+.card img{width:100%;height:100%;object-fit:contain;display:block}
+.badges{position:absolute;top:8px;right:8px;display:flex;gap:4px;flex-wrap:wrap}
+.b{font-size:11px;padding:2px 7px;border-radius:99px;background:#fff;border:1px solid var(--line)}
+.b.new{background:var(--new);color:#fff;border-color:var(--new)}
+.b.low{background:var(--accent);color:#fff;border-color:var(--accent)}
+.b.top{background:var(--gold);color:#fff;border-color:var(--gold)}
+.body{padding:10px;display:flex;flex-direction:column;gap:6px;flex:1}
+.t{font-size:13px;line-height:1.45;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;text-decoration:none}
+.price{font-size:18px;font-weight:700}
+.row{display:flex;justify-content:space-between;gap:6px;font-size:12px;color:var(--mute)}
+.ver{color:var(--accent);font-weight:600}
+.ali-btn{margin-top:auto;font-size:12px;padding:6px}
+.ali{font-size:12px;background:#fff7ed;border-top:1px solid #fde7c7;padding:10px;display:none}
+.ali.open{display:block}
+.ali ul{margin:6px 0 0;padding-inline-start:16px}
+.empty{background:var(--card);border:1px dashed var(--line);border-radius:14px;padding:24px;text-align:center;color:var(--mute)}
+.err{background:#fff7ed;border:1px solid #fed7aa;color:var(--warn);border-radius:12px;padding:10px 14px;margin-bottom:12px;font-size:13px}
+dialog{border:none;border-radius:16px;padding:0;width:min(760px,96vw);max-height:92vh}
+dialog::backdrop{background:rgba(0,0,0,.35)}
+.dlg{padding:18px;overflow:auto;max-height:92vh}
+.dlg h2{margin:0 0 12px;font-size:18px}
+fieldset{border:1px solid var(--line);border-radius:12px;margin:0 0 14px;padding:12px}
+legend{font-weight:600;padding:0 6px}
+.f{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.f label{min-width:110px;color:var(--mute);font-size:13px}
+.item{border:1px solid var(--line);border-radius:10px;padding:8px;margin-bottom:8px;display:grid;gap:6px}
+.item input,.item textarea,.item select{width:100%}
+.hint{font-size:12px;color:var(--mute)}
+.actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end;position:sticky;bottom:-18px;background:#fff;padding:10px 0}
+#toast{position:fixed;bottom:16px;left:50%;transform:translateX(-50%);background:var(--ink);color:#fff;padding:10px 16px;border-radius:10px;font-size:13px;display:none;z-index:20}
+@media(max-width:600px){.summary{grid-template-columns:1fr 1fr}.verdict{grid-column:1/-1}.kpi b{font-size:20px}}
+</style>
+</head>
+<body>
+<header><div class="bar">
+  <h1>رادار المنتجات الجديدة <span class="sub" id="updated">—</span></h1>
+  <button class="primary" id="refresh">تحديث</button>
+  <button id="openSettings">الإعدادات</button>
+</div></header>
+
+<main>
+  <div id="errors"></div>
+  <div class="summary" id="summary"></div>
+  <div class="tabs" id="tabs"></div>
+  <div class="tools">
+    <span>ترتيب:</span>
+    <select id="sort">
+      <option value="newest">الأحدث أولًا</option>
+      <option value="price">الأقل سعرًا</option>
+      <option value="orders">الأعلى طلبًا</option>
+    </select>
+    <label><input type="checkbox" id="onlyNew"> الجديد فقط</label>
+    <span id="filterNote"></span>
+  </div>
+  <div id="content"></div>
+</main>
+
+<dialog id="settings"><div class="dlg">
+  <h2>الإعدادات</h2>
+  <fieldset><legend>العرض</legend>
+    <div class="f"><label>عدد المنتجات لكل قسم</label><input type="number" id="sPer" min="1" max="200" style="width:90px"></div>
+    <div class="f"><label>السنة</label><select id="sYear"></select>
+      <label style="min-width:auto">الشهر</label><select id="sMonth"></select></div>
+    <div class="f"><label>المتاجر الموثّقة فقط</label><input type="checkbox" id="sVerified">
+      <span class="hint">يُطبّق على المواقع اللي تعطي حالة التوثيق (مثل علي بابا).</span></div>
+  </fieldset>
+  <fieldset><legend>الأقسام (أنواع المنتجات)</legend>
+    <div id="sCats"></div><button id="addCat">+ إضافة قسم</button>
+    <p class="hint">كلمات البحث تُفصل بفاصلة. القسم الجديد تظهر منتجاته بعد أول تحديث.</p>
+  </fieldset>
+  <fieldset><legend>المواقع</legend>
+    <div id="sSites"></div><button id="addSite">+ إضافة موقع</button>
+    <p class="hint">«قوقل شوبنق»: يكفي تكتب كلمة من اسم الموقع أو نطاقه (مثل: extra أو jarir). «Apify»: اكتب معرّف الأداة (actor) لهذا الموقع.</p>
+  </fieldset>
+  <fieldset><legend>الربط مع GitHub</legend>
+    <div class="f"><label>المستودع</label><input id="sRepo" placeholder="username/mug-radar" style="flex:1"></div>
+    <div class="f"><label>التوكن</label><input id="sToken" type="password" placeholder="github_pat_..." style="flex:1"></div>
+    <p class="hint">توكن Fine-grained لهذا المستودع فقط بصلاحيتي Actions و Contents (قراءة وكتابة). يُحفظ في هذا المتصفح فقط.</p>
+  </fieldset>
+  <div class="actions">
+    <button id="sCancel">إلغاء</button>
+    <button id="sExport">تنزيل config.json</button>
+    <button class="primary" id="sSave">حفظ</button>
+  </div>
+</div></dialog>
+<div id="toast"></div>
+
+<script>
+const MONTHS=["يناير","فبراير","مارس","أبريل","مايو","يونيو","يوليو","أغسطس","سبتمبر","أكتوبر","نوفمبر","ديسمبر"];
+const store={get(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}},set(k,v){try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+let CFG=null,DATA=null,TAB=null;
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const money=(n,c)=>n==null?"—":new Intl.NumberFormat("ar-SA",{maximumFractionDigits:2}).format(n)+" "+(c==="SAR"||!c?"ر.س":c==="USD"?"$":c);
+const num=n=>new Intl.NumberFormat("ar-SA").format(n);
+function toast(m,ms=3500){const t=$("#toast");t.textContent=m;t.style.display="block";clearTimeout(t._h);t._h=setTimeout(()=>t.style.display="none",ms)}
+function guessRepo(){const h=location.hostname;if(h.endsWith(".github.io")){const u=h.split(".")[0];const p=location.pathname.split("/").filter(Boolean)[0];return p?`${u}/${p}`:`${u}/${u}.github.io`}return""}
+
+async function load(){
+  const bust="?t="+Date.now();
+  const [c,d]=await Promise.all([fetch("config.json"+bust).then(r=>r.json()),fetch("data.json"+bust).then(r=>r.ok?r.json():null).catch(()=>null)]);
+  CFG=Object.assign(c,store.get("cfg_local",{}));
+  DATA=d||{products:[],categories:[],sites:[],summary:{by_category:{}},errors:[]};
+  if(!TAB)TAB=CFG.categories[0]?.id;
+  render();
+}
+
+function filtered(){
+  const y=CFG.year,m=CFG.month;
+  return DATA.products.filter(p=>{
+    const d=p.first_seen||"";
+    if(y!=="all"&&d.slice(0,4)!==String(y))return false;
+    if(m!=="all"&&Number(d.slice(5,7))!==Number(m))return false;
+    if(CFG.verified_only&&p.verified===false)return false;
+    if($("#onlyNew").checked&&!p.is_new)return false;
+    return true;
+  });
+}
+
+function render(){
+  $("#updated").textContent=DATA.updated_at?("آخر تحديث: "+new Date(DATA.updated_at).toLocaleString("ar-SA",{dateStyle:"medium",timeStyle:"short"})):"ما فيه بيانات للحين — اضغط «تحديث»";
+  $("#errors").innerHTML=(DATA.errors||[]).length?`<div class="err">${DATA.errors.map(esc).join("<br>")}</div>`:"";
+  const fy=CFG.year==="all"?"":` · السنة ${CFG.year}`,fm=CFG.month==="all"?"":` · ${MONTHS[CFG.month-1]}`;
+  $("#filterNote").textContent=(fy||fm)?("فلتر:"+fy+fm):"";
+  const prods=filtered();
+  const newAll=DATA.products.filter(p=>p.is_new);
+  const catName=id=>(CFG.categories.find(c=>c.id===id)||{}).name||id;
+  const byCatNew=CFG.categories.map(c=>`${esc(c.name)}: <b style="display:inline;font-size:inherit">${num(newAll.filter(p=>p.category===c.id).length)}</b>`).join(" · ");
+  let verdict;
+  if(!DATA.updated_at)verdict="بعد أول تحديث يظهر هنا الحكم النهائي.";
+  else if(DATA.first_run)verdict="هذا أول تحديث، فكل المنتجات تُعتبر أساس المقارنة. من بكرة يظهر لك الجديد مقارنة باليوم اللي قبله.";
+  else if(newAll.length)verdict=`نعم، فيه ${num(newAll.length)} منتج جديد ما كان موجود في التحديث السابق.`;
+  else verdict="لا، ما انضاف شي جديد مقارنة بالتحديث السابق.";
+  const priced=prods.filter(p=>p.price);const cheapest=[...priced].sort((a,b)=>a.price-b.price)[0];
+  const top=[...prods].sort((a,b)=>(b.orders||0)-(a.orders||0))[0];
+  $("#summary").innerHTML=`
+   <div class="kpi verdict"><small>التقييم النهائي</small><div style="font-weight:600;margin:4px 0">${verdict}</div><small>${byCatNew}</small></div>
+   <div class="kpi"><small>منتجات معروضة</small><b>${num(prods.length)}</b><small>${num(CFG.categories.length)} أقسام · ${num(CFG.sites.length)} مواقع</small></div>
+   <div class="kpi"><small>أقل سعر بالكل</small><b>${cheapest?money(cheapest.price,cheapest.currency):"—"}</b><small>${cheapest?esc(catName(cheapest.category))+" · "+esc(siteName(cheapest.site)):""}</small></div>
+   <div class="kpi"><small>الأعلى طلبًا</small><b>${top&&top.orders?num(top.orders):"—"}</b><small>${top&&top.orders?esc(top.title.slice(0,40)):"حسب المتوفر من المواقع"}</small></div>`;
+  $("#tabs").innerHTML=CFG.categories.map(c=>{const n=prods.filter(p=>p.category===c.id).length;const nn=prods.filter(p=>p.category===c.id&&p.is_new).length;
+    return `<button class="tab ${c.id===TAB?"on":""}" data-id="${esc(c.id)}">${esc(c.name)} (${num(n)})${nn?` <span class="b new">${num(nn)} جديد</span>`:""}</button>`}).join("");
+  document.querySelectorAll(".tab").forEach(b=>b.onclick=()=>{TAB=b.dataset.id;render()});
+  const sort=$("#sort").value;
+  const sorter={newest:(a,b)=>(b.first_seen||"").localeCompare(a.first_seen||"")||(b.is_new-a.is_new),price:(a,b)=>(a.price??1e12)-(b.price??1e12),orders:(a,b)=>(b.orders||0)-(a.orders||0)}[sort];
+  const inCat=prods.filter(p=>p.category===TAB);
+  let html="";
+  for(const s of CFG.sites){
+    const all=inCat.filter(p=>p.site===s.id);
+    const items=[...all].sort(sorter).slice(0,CFG.per_section);
+    const low=all.filter(p=>p.price).sort((a,b)=>a.price-b.price)[0];
+    const topO=all.filter(p=>p.orders).sort((a,b)=>b.orders-a.orders)[0];
+    html+=`<section class="site"><div class="site-h"><h3>${esc(s.name)}</h3><span class="meta">${num(items.length)} من ${num(all.length)}${low?` · أقل سعر: <b>${money(low.price,low.currency)}</b>`:""}${topO?` · أعلى طلبات: <b>${num(topO.orders)}</b>`:""}</span></div>`;
+    html+=items.length?`<div class="grid">${items.map(p=>card(p,low,topO)).join("")}</div>`:`<div class="empty">ما فيه منتجات من هذا الموقع حاليًا${DATA.updated_at?"":" — اضغط «تحديث»"}.</div>`;
+    html+="</section>";
+  }
+  $("#content").innerHTML=html||`<div class="empty">أضف موقعًا من الإعدادات.</div>`;
+  document.querySelectorAll(".ali-btn").forEach(b=>b.onclick=()=>{const el=document.getElementById("ali-"+b.dataset.id);el.classList.toggle("open")});
+}
+function siteName(id){return (CFG.sites.find(s=>s.id===id)||{}).name||id}
+function card(p,low,topO){
+  const a=p.alibaba;
+  const ali=p.site==="alibaba"?"":`<button class="ali-btn" data-id="${p.id}">أرخص مثله في علي بابا</button>`;
+  const aliBox=p.site==="alibaba"?"":`<div class="ali" id="ali-${p.id}">${a?`
+     <a href="${esc(a.url)}" target="_blank" rel="noopener"><b>${money(a.price,a.currency)}</b> — ${esc(a.title)}</a>
+     <div>${esc(a.store||"")} ${a.verified?' <span class="ver">✓ مورّد موثّق</span>':""}${a.orders?` · ${num(a.orders)} طلب`:""}</div>
+     ${a.features&&a.features.length?`<ul>${a.features.map(f=>`<li>${esc(f)}</li>`).join("")}</ul>`:""}`
+   :"ما فيه مطابقة محفوظة لهذا المنتج للحين. المطابقة تنحسب في التحديث لأعلى المنتجات طلبًا في كل قسم (يحتاج APIFY_TOKEN)."}</div>`;
+  return `<div class="card">
+    <div class="badges">${p.is_new?' <span class="b new">جديد</span>':""}${low&&low.id===p.id?' <span class="b low">الأرخص</span>':""}${topO&&topO.id===p.id?' <span class="b top">الأعلى طلبًا</span>':""}</div>
+    <a class="img" href="${esc(p.url)}" target="_blank" rel="noopener">${p.image?`<img loading="lazy" src="${esc(p.image)}" alt="">`:""}</a>
+    <div class="body">
+      <a class="t" href="${esc(p.url)}" target="_blank" rel="noopener" title="${esc(p.title)}">${esc(p.title)}</a>
+      <div class="price">${money(p.price,p.currency)}</div>
+      <div class="row"><span>${esc(p.store||"")}${p.verified?' <span class="ver">✓ موثّق</span>':""}</span></div>
+      <div class="row"><span>${p.orders?num(p.orders)+" طلب":p.reviews?num(p.reviews)+" تقييم":""}</span><span>${p.first_seen?"رُصد "+p.first_seen:""}</span></div>
+      ${ali}
+    </div>${aliBox}</div>`;
+}
+
+function slug(s){return (s||"").toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")||("x"+Date.now().toString(36))}
+function openSettings(){
+  $("#sPer").value=CFG.per_section;
+  const years=new Set([new Date().getFullYear(),...DATA.products.map(p=>(p.first_seen||"").slice(0,4)).filter(Boolean).map(Number)]);
+  $("#sYear").innerHTML=`<option value="all">كل السنوات</option>`+[...years].sort((a,b)=>b-a).map(y=>`<option ${String(CFG.year)===String(y)?"selected":""}>${y}</option>`).join("");
+  $("#sMonth").innerHTML=`<option value="all">كل الشهور</option>`+MONTHS.map((m,i)=>`<option value="${i+1}" ${String(CFG.month)===String(i+1)?"selected":""}>${m}</option>`).join("");
+  $("#sVerified").checked=!!CFG.verified_only;
+  $("#sCats").innerHTML=CFG.categories.map(catRow).join("");
+  $("#sSites").innerHTML=CFG.sites.map(siteRow).join("");
+  $("#sRepo").value=store.get("gh_repo",guessRepo());$("#sToken").value=store.get("gh_token","");
+  bindRemove();$("#settings").showModal();
+}
+const catRow=c=>`<div class="item" data-kind="cat" data-id="${esc(c.id)}"><input class="n" value="${esc(c.name)}" placeholder="اسم القسم"><textarea class="q" rows="2" placeholder="كلمات البحث، مفصولة بفاصلة">${esc((c.queries||[]).join(", "))}</textarea><button class="rm">حذف</button></div>`;
+const siteRow=s=>`<div class="item" data-kind="site" data-id="${esc(s.id)}" data-extra="${esc(JSON.stringify({input:s.input,fields:s.fields,catch_all:s.catch_all}))}">
+  <input class="n" value="${esc(s.name)}" placeholder="اسم الموقع">
+  <select class="src"><option value="google_shopping" ${s.source==="google_shopping"?"selected":""}>قوقل شوبنق (السعودية)</option><option value="aliexpress_api" ${s.source==="aliexpress_api"?"selected":""}>واجهة علي إكسبرس</option><option value="apify" ${s.source==="apify"?"selected":""}>Apify</option></select>
+  <input class="m" value="${esc((s.match||[]).join(", "))}" placeholder="كلمات تمييز الموقع (مثل: noon)">
+  <input class="a" value="${esc(s.actor||"")}" placeholder="معرّف أداة Apify">
+  <button class="rm">حذف</button></div>`;
+function bindRemove(){document.querySelectorAll("#settings .rm").forEach(b=>b.onclick=()=>b.closest(".item").remove())}
+function readSettings(){
+  const c=structuredClone(CFG);
+  c.per_section=Math.max(1,parseInt($("#sPer").value)||20);
+  c.year=$("#sYear").value;c.month=$("#sMonth").value;c.verified_only=$("#sVerified").checked;
+  c.categories=[...document.querySelectorAll('#sCats .item')].map(el=>({id:el.dataset.id||slug(el.querySelector(".n").value),name:el.querySelector(".n").value.trim(),queries:el.querySelector(".q").value.split(/[,،]/).map(s=>s.trim()).filter(Boolean)})).filter(x=>x.name);
+  c.sites=[...document.querySelectorAll('#sSites .item')].map(el=>{const ex=JSON.parse(el.dataset.extra||"{}");const s={id:el.dataset.id||slug(el.querySelector(".m").value||el.querySelector(".n").value),name:el.querySelector(".n").value.trim(),source:el.querySelector(".src").value,match:el.querySelector(".m").value.split(/[,،]/).map(s=>s.trim()).filter(Boolean)};
+    const a=el.querySelector(".a").value.trim();if(a)s.actor=a;if(ex.input)s.input=ex.input;if(ex.fields)s.fields=ex.fields;if(ex.catch_all)s.catch_all=true;
+    if(s.source==="apify"&&!s.input)s.input={search:"{query}",maxItems:40};return s}).filter(x=>x.name);
+  return c;
+}
+$("#addCat").onclick=()=>{$("#sCats").insertAdjacentHTML("beforeend",catRow({id:"",name:"",queries:[]}).replace('data-id=""','data-id="cat-'+Date.now().toString(36)+'"'));bindRemove()};
+$("#addSite").onclick=()=>{$("#sSites").insertAdjacentHTML("beforeend",siteRow({id:"",name:"",source:"google_shopping",match:[]}).replace('data-id=""','data-id="site-'+Date.now().toString(36)+'"'));bindRemove()};
+$("#openSettings").onclick=openSettings;
+$("#sCancel").onclick=()=>$("#settings").close();
+$("#sExport").onclick=()=>{const c=readSettings();const b=new Blob([JSON.stringify(c,null,2)],{type:"application/json"});const a=document.createElement("a");a.href=URL.createObjectURL(b);a.download="config.json";a.click()};
+$("#sSave").onclick=async()=>{
+  const c=readSettings();store.set("gh_repo",$("#sRepo").value.trim());store.set("gh_token",$("#sToken").value.trim());
+  CFG=c;store.set("cfg_local",{per_section:c.per_section,year:c.year,month:c.month,verified_only:c.verified_only,categories:c.categories,sites:c.sites});
+  $("#settings").close();if(!CFG.categories.find(x=>x.id===TAB))TAB=CFG.categories[0]?.id;render();
+  const {repo,token}=gh();
+  if(repo&&token){try{await saveConfig(c);toast("انحفظت الإعدادات في GitHub. اضغط «تحديث» عشان تنطبق على البحث.")}catch(e){toast("انحفظت هنا، لكن فشل الحفظ في GitHub: "+e.message,6000)}}
+  else toast("انحفظت في هذا المتصفح. أضف المستودع والتوكن عشان تنحفظ في GitHub وتأثر على البحث.",6000);
+};
+$("#sort").onchange=render;$("#onlyNew").onchange=render;
+
+function gh(){return{repo:store.get("gh_repo",guessRepo()),token:store.get("gh_token","")}}
+async function api(path,opt={}){const {repo,token}=gh();const r=await fetch(`https://api.github.com/repos/${repo}${path}`,{...opt,headers:{Accept:"application/vnd.github+json",Authorization:`Bearer ${token}`,...(opt.headers||{})}});if(!r.ok)throw new Error(r.status+" "+(await r.text()).slice(0,120));return r.status===204?null:r.json()}
+async function saveConfig(c){
+  const cur=await api("/contents/config.json");
+  const content=btoa(unescape(encodeURIComponent(JSON.stringify(c,null,2)+"\n")));
+  await api("/contents/config.json",{method:"PUT",body:JSON.stringify({message:"تحديث الإعدادات من الداشبورد",content,sha:cur.sha})});
+}
+$("#refresh").onclick=async()=>{
+  const {repo,token}=gh();const btn=$("#refresh");
+  if(!repo||!token){await load();toast("حمّلت آخر بيانات. لتشغيل بحث جديد أضف المستودع والتوكن من الإعدادات.",6000);return}
+  btn.disabled=true;btn.textContent="جاري التحديث…";
+  try{
+    const started=new Date(Date.now()-5000).toISOString();
+    await api("/actions/workflows/update.yml/dispatches",{method:"POST",body:JSON.stringify({ref:"main"})});
+    let run=null;
+    for(let i=0;i<180;i++){
+      await new Promise(r=>setTimeout(r,10000));
+      const res=await api(`/actions/workflows/update.yml/runs?event=workflow_dispatch&per_page=5&created=>=${started}`);
+      run=res.workflow_runs[0];
+      if(run)btn.textContent=run.status==="completed"?"اكتمل":"جاري البحث… "+Math.round(i/6)+" د";
+      if(run&&run.status==="completed")break;
+    }
+    if(run&&run.conclusion==="success"){await new Promise(r=>setTimeout(r,45000));await load();toast("تم التحديث ✓")}
+    else toast("التحديث ما نجح، شوف صفحة Actions في المستودع.",6000);
+  }catch(e){toast("خطأ: "+e.message,6000)}
+  btn.disabled=false;btn.textContent="تحديث";
+};
+load().catch(e=>{$("#content").innerHTML=`<div class="empty">تعذّر تحميل البيانات: ${esc(e.message)}</div>`});
+</script>
+</body>
+</html>

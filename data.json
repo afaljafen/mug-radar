@@ -1,0 +1,28 @@
+{
+  "updated_at": null,
+  "previous_update": null,
+  "first_run": true,
+  "categories": [
+    { "id": "water", "name": "مقات حرارية للماء" },
+    { "id": "coffee", "name": "مقات حرارية للقهوة" },
+    { "id": "ceramic", "name": "أكواب سيراميك حديثة" }
+  ],
+  "sites": [
+    { "id": "amazon", "name": "أمازون" },
+    { "id": "noon", "name": "نون" },
+    { "id": "trendyol", "name": "ترنديول" },
+    { "id": "aliexpress", "name": "علي إكسبرس" },
+    { "id": "alibaba", "name": "علي بابا" },
+    { "id": "saudi", "name": "المتاجر السعودية (سلة، زد وغيرها)" }
+  ],
+  "summary": {
+    "new_total": 0,
+    "by_category": {
+      "water": { "total": 0, "new": 0, "cheapest": null, "top_orders": null },
+      "coffee": { "total": 0, "new": 0, "cheapest": null, "top_orders": null },
+      "ceramic": { "total": 0, "new": 0, "cheapest": null, "top_orders": null }
+    }
+  },
+  "products": [],
+  "errors": []
+}
