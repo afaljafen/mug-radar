@@ -9,17 +9,17 @@
     {
       "id": "water",
       "name": "مقات حرارية للماء",
-      "queries": ["smart water bottle temperature display", "insulated water tumbler LED temperature", "مطارة ماء حرارية ذكية"]
+      "queries": ["ترمس ماء ستانلس بشاشة حرارة", "insulated water tumbler LED temperature", "مطارة ماء حرارية ذكية"]
     },
     {
       "id": "coffee",
       "name": "مقات حرارية للقهوة",
-      "queries": ["self heating coffee mug", "smart coffee mug temperature control", "مق قهوة حراري ذكي"]
+      "queries": ["كوب قهوة حراري ستانلس", "smart coffee mug temperature control", "مق قهوة حراري ذكي"]
     },
     {
       "id": "ceramic",
       "name": "أكواب سيراميك حديثة",
-      "queries": ["modern ceramic mug new design", "aesthetic ceramic coffee cup", "كوب سيراميك تصميم حديث"]
+      "queries": ["طقم أكواب قهوة سيراميك", "aesthetic ceramic coffee cup", "كوب سيراميك تصميم حديث"]
     }
   ],
   "sites": [
