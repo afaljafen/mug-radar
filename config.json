@@ -23,9 +23,9 @@
     }
   ],
   "sites": [
-    { "id": "amazon", "name": "أمازون", "source": "google_shopping", "match": ["amazon"] },
-    { "id": "noon", "name": "نون", "source": "google_shopping", "match": ["noon"] },
-    { "id": "trendyol", "name": "ترنديول", "source": "google_shopping", "match": ["trendyol"] },
+    { "id": "amazon", "name": "أمازون", "source": "google_shopping", "match": ["amazon", "أمازون"] },
+    { "id": "noon", "name": "نون", "source": "google_shopping", "match": ["noon", "نون"] },
+    { "id": "trendyol", "name": "ترنديول", "source": "google_shopping", "match": ["trendyol", "ترينديول", "ترنديول"] },
     { "id": "aliexpress", "name": "علي إكسبرس", "source": "aliexpress_api", "match": ["aliexpress"] },
     {
       "id": "alibaba",

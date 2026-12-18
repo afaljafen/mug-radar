@@ -1,0 +1,28 @@
+name: تحديث المنتجات
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "53 2 * * *" # 5:53 الصبح بتوقيت الرياض
+permissions:
+  contents: write
+concurrency:
+  group: update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: جلب المنتجات
+        env:
+          SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
+        run: python3 scripts/update.py
+      - name: حفظ النتائج
+        run: |
+          git add -A data.json state.json
+          git diff --cached --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "تحديث المنتجات"
+          git pull --rebase
+          git push
