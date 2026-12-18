@@ -39,15 +39,24 @@ def search(query, cfg, key):
     return results
 
 
+def matches(word, store):
+    word = word.lower()
+    start = r"(?<!\w)" if re.match(r"\w", word) else ""
+    return re.search(start + re.escape(word) + r"(?!\w)", store.lower())
+
+
 def pick_site(store, sites):
-    store = store.lower()
-    words = re.findall(r"\w+", store)
-    for s in sites:
-        for m in (x.lower() for x in s.get("match", []) if x):
-            if (m in store) if m.isascii() else (m in words):
-                # المواقع اللي مصدرها غير قوقل شوبنق نتجاهل نتائجها هنا
-                return s if s["source"] == "google_shopping" else None
+    # أطول كلمة مطابقة تفوز: «desertcart» تغلب «.sa»
+    hits = [(len(m), s) for s in sites for m in s.get("match", []) if m and matches(m, store)]
+    if hits:
+        site = max(hits, key=lambda h: h[0])[1]
+        # المواقع اللي مصدرها غير قوقل شوبنق نتجاهل نتائجها هنا
+        return site if site["source"] == "google_shopping" else None
     return next((s for s in sites if s.get("catch_all")), None)
+
+
+def product_id(store, title):
+    return hashlib.sha1(f"{store}|{title}".lower().encode()).hexdigest()[:12]
 
 
 def currency(text):
@@ -104,7 +113,7 @@ def main():
             site = pick_site(store, sites)
             if not (title and url and site):
                 continue
-            pid = hashlib.sha1(f"{site['id']}|{store}|{title}".lower().encode()).hexdigest()[:12]
+            pid = product_id(store, title)
             if pid in found:
                 continue
             is_new = pid not in state["first_seen"] and not baseline

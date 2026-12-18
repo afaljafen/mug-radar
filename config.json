@@ -45,7 +45,8 @@
         "features": "attributes"
       }
     },
-    { "id": "saudi", "name": "المتاجر السعودية (سلة، زد وغيرها)", "source": "google_shopping", "catch_all": true }
+    { "id": "saudi", "name": "المتاجر السعودية", "source": "google_shopping", "match": [".sa", "extra stores", "extra.com", "اكسترا", "jarir", "جرير", "saco", "ساكو", "alsaif gallery", "السيف غاليري", "techsignsa", "qavashop", "nazakah"] },
+    { "id": "other", "name": "متاجر أخرى", "source": "google_shopping", "match": ["desertcart"], "catch_all": true }
   ],
   "alibaba_match": {
     "enabled": true,

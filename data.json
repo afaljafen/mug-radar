@@ -39,7 +39,11 @@
   },
   {
    "id": "saudi",
-   "name": "المتاجر السعودية (سلة، زد وغيرها)"
+   "name": "المتاجر السعودية"
+  },
+  {
+   "id": "other",
+   "name": "متاجر أخرى"
   }
  ],
  "summary": {
@@ -67,9 +71,9 @@
  },
  "products": [
   {
-   "id": "4730818351db",
+   "id": "2b2a0e3d7c4a",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Malayalam",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:8591439608863392295,headlineOfferDocid:8591439608863392295,imageDocid:10073271382624734089,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSoi2f1nQqW8QvaoWmIVwrpzVP-QbEtGDCEp7CLIbuRmQyfJAFv88Us2ljR-15gS5822jwErGO29fAgIdCgmNJnWABO1Wf8SgvyngWOeIs",
@@ -86,9 +90,9 @@
    "alibaba": null
   },
   {
-   "id": "46f95e1b3f03",
+   "id": "d478f480cb1a",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle Urdu",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:211245334259193160,headlineOfferDocid:211245334259193160,imageDocid:13963383792900462297,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSpX9ZmJamwDS8euCn_5_RM0FWcRBBYZRqBDaEiSkmZLT261gMeiw_7ug-nrTP6_ZB9UwsiWdOAnzgBSW2K3WpNQUwxXvWzQQ1gy_diy6t5",
@@ -105,9 +109,9 @@
    "alibaba": null
   },
   {
-   "id": "d164e2798134",
+   "id": "f628404316ee",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Urdu",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:3870422287620711306,headlineOfferDocid:3870422287620711306,imageDocid:12134876103283013302,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ4lPqS6RbJBwqI5onLctcdcv7jlXCaYy545Gmx2COL9et5yvPgsDkXMEoVCEZ9vD5OuSALSjtAX5VRK0nNzYXLWQ2ds90rGrA37P31H9M",
@@ -124,9 +128,9 @@
    "alibaba": null
   },
   {
-   "id": "1ebc8d45ab38",
+   "id": "5546edd909b5",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Temperature Bottle With Smart Display Black",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:7123627616790279160,headlineOfferDocid:7123627616790279160,imageDocid:425254738885581236,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSM3YoZDpP1E_AYIjjug6D6YZ2VMVhMq94RuPIppcVs_FAJ9lhjk5mr5FANMrKnx9dz0RdxarbHu_rRkxeAozZr2XsBQ2VEe22Bmre1XrdQ",
@@ -143,9 +147,9 @@
    "alibaba": null
   },
   {
-   "id": "8eded367f493",
+   "id": "f39573f0d2c7",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle English",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:14839766343120744544,headlineOfferDocid:14839766343120744544,imageDocid:3087630896478145868,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSYqrKqTLqqfUAWjko0KjdD0PXlSk_4xOQmw4ncvU6qPhhyWiIytAKcAFzCT8uspEu8dHxwEOur_MHhFEgtwLEXZsVfr_bw_LhBQfayU_4",
@@ -162,9 +166,9 @@
    "alibaba": null
   },
   {
-   "id": "06a5c8a3c392",
+   "id": "25739b0a26e2",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "StepUp Online Smart Digital Thermal Bottle Temp Display",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=catalogid:6272484136967655636,productid:17416550450840890616,headlineOfferDocid:3016936268654620772,imageDocid:2827770824702692372,gpcid:3594840413854034434,mid:576462550669686483,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRwZIl1AF0fE7YpYRzxPgc6SueJkGlmJqB5nhR3UR-XaE9QVl-DzAfZ0b-5-Lu8F3zkTvskpsGeEIVv_5GXhyQMpNTUn5AGf00CpJhc9lE",
@@ -181,9 +185,9 @@
    "alibaba": null
   },
   {
-   "id": "38857b5eb976",
+   "id": "1fddb82db9d2",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Temperature Bottle With Smart Display Blue",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:12480906938607111762,headlineOfferDocid:12480906938607111762,imageDocid:16714175505078833141,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRSCwP5GC1wR2MKmD38UGkw-tdfbf6mDwEERq4iMi2UOwDfXzcvAcrrECKtjrs_QAa72JqffY65XrMyAXC4K5EJyPtoQQDkI_F3_5LjO60",
@@ -200,9 +204,9 @@
    "alibaba": null
   },
   {
-   "id": "a60a834dd435",
+   "id": "33e8cacfc4bc",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Punjabi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:13443596593347506635,headlineOfferDocid:13443596593347506635,imageDocid:14258000283769061623,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSTjLbRsIXSeCM7otbZI1cPc9SP5lmnvvdIWvc5Ej0IWY9LmpopB3hQyHKH7Wo20-UH2szAYzHcrOqBDUldDmdTMPqKqReoLDO3VQEdERHA",
@@ -219,9 +223,9 @@
    "alibaba": null
   },
   {
-   "id": "00abeda40ffa",
+   "id": "aa8cc9744cc2",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "مج استانلس حافظ للحرارة سعة 500 مل Blupebble Smart Water Bottle",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=catalogid:2160919758076578268,productid:8256484026625790294,headlineOfferDocid:5500348645038535287,imageDocid:17792924666826838459,gpcid:6329219107649167103,mid:576462868412796148,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQzWSoGx7GgU7gED0ff6mjsERDi-T6yv5Hv0xtOTpY6-pGdv0YSym13m5gc67N41O2b3bcr6_oR0PMx8FSc0dMQF2CtlznOOFyAJKpI-6n5e97m86mDU0C0",
@@ -238,9 +242,9 @@
    "alibaba": null
   },
   {
-   "id": "f090e45c6c2e",
+   "id": "21361abc459e",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Kannada",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:11917471959859136342,headlineOfferDocid:11917471959859136342,imageDocid:601683206405278059,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcSyUUQQy71_LeiW6eMHvoGnhG5WRDbX8EHtKOpOkhGWVEgZ7oHpOq2U9FMDZMdVKoCa20iTt0tmYi9Tvfq0JfCvgyf0Lf4j3NEGeD2ffD7_",
@@ -257,9 +261,9 @@
    "alibaba": null
   },
   {
-   "id": "7460bd55397e",
+   "id": "8edf1ffc6f99",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Gujarati",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:2575973164016088835,headlineOfferDocid:2575973164016088835,imageDocid:16594147401030651589,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTxaaO3xnWuj_a9uqmg_T2neLC4_xuUevy6UkjtQNwNBbetuoTcwLCt1NOesSlGhfo2pSEPQy2XWofwWTJHJ5Z3UqnCSFz3T_fing_L7Uw",
@@ -276,9 +280,9 @@
    "alibaba": null
   },
   {
-   "id": "a0fd96c26baa",
+   "id": "bfb6fec49a03",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Hindi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:4185589226846925935,headlineOfferDocid:4185589226846925935,imageDocid:4354376263952112599,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTrRtGcEZm3dqKUWJZv_3ozGvRycpjBno-iRJq3Io26PASL8u1h9Wex6-TI6Sj6XUyAEFAtxZX8fCEV63k61iOE4sOz--bM-8xVD8EoYiY",
@@ -295,9 +299,9 @@
    "alibaba": null
   },
   {
-   "id": "70f90a66f428",
+   "id": "8857a3aac881",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Kannada",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:12812465441894470306,headlineOfferDocid:12812465441894470306,imageDocid:51636395690361201,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRLiG5dNZT3G2YsxjXqWVNU2JX9L4TaqBqKbChMw-BVuyh8c17cGAJ7LFLFaft9Leu88Ogk4q0tF6BZcEgk4YB9HY871o0zp3hLUTPWYv0",
@@ -314,9 +318,9 @@
    "alibaba": null
   },
   {
-   "id": "c778fe636a2c",
+   "id": "82919d6958fc",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Temperature Bottle With Smart Display White",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:9032705551583543421,headlineOfferDocid:9032705551583543421,imageDocid:3428144146597424106,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT1NGxrOFxeknllX4582iUDlBVExt9kBfhG1_WyKNJYuY41p9dDF0ApBNzdXCP2MJetopH6Z8HRsTrphhG7prnQViKWOir2H3T1KHes_xI",
@@ -333,7 +337,7 @@
    "alibaba": null
   },
   {
-   "id": "16080e15190f",
+   "id": "854b686b5758",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة مياه ذكية من الستانلس ستيل من ازوني مع شاشة رقمية لدرجة الحرارة، كوب سفر مانع للتسرب محمول للسفر والشاي والقهوة للمدرسة والمكتب (اسود، ابيض)",
@@ -352,9 +356,9 @@
    "alibaba": null
   },
   {
-   "id": "e1a72df07a86",
+   "id": "e6a12d492828",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Malayalam",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:10951607419305238044,headlineOfferDocid:10951607419305238044,imageDocid:17156695755665596916,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTYA8BR1Qy3MK5Dwk4lTXHjl-UwD_t5z8X6zMYhTSx-ut79u9cHJwbkrrkHxBEXb85Th0Jm5miV57-VfZzCh9Pujg0vaBC0MAkt2SQrbQf7",
@@ -371,9 +375,9 @@
    "alibaba": null
   },
   {
-   "id": "25d405f696e9",
+   "id": "30ca79ccc233",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display English",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:8377388574604594421,headlineOfferDocid:8377388574604594421,imageDocid:12687598732959063582,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTEp_0aUcZCQbRZpucOdroy-adHTCDJs0rV8jg7Qn4nhWSttykh9rTwC2PGAaGfEGF4fOjo-otYgHaxORJoU1fxLhpFpmSes7t1JEVrArKv",
@@ -390,9 +394,9 @@
    "alibaba": null
   },
   {
-   "id": "b1b9221d293f",
+   "id": "b89445911247",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Punjabi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:5668436752807916019,headlineOfferDocid:5668436752807916019,imageDocid:6995484014468725091,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQfiavOvcd1wuqWqSkmcayp6H5icnwnbndfTle8TZMOXluVl5_Q4o89k52HYXAcwp2nCq_BNkMSSgSIz6klsiaNoXzqd8jbiKtd6cRrxj_k",
@@ -409,9 +413,9 @@
    "alibaba": null
   },
   {
-   "id": "46fcacfe5d17",
+   "id": "fe3244615c90",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle Malayalam",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:4134717224036676422,headlineOfferDocid:4134717224036676422,imageDocid:1541857077650539759,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcS47yvjh-CHstArO5T4x5gJu5-o0I7LmxTrwQYFlVv92EmhXjjTCCutqSP2EkGgoo3-MJ03KDZ0_2xQ2iYmm56SO6uUbHVit6jKiu-Ipgk",
@@ -428,9 +432,9 @@
    "alibaba": null
   },
   {
-   "id": "8d6f8f0fe456",
+   "id": "c27795573af2",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle Hindi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:991169849093026827,headlineOfferDocid:991169849093026827,imageDocid:10328177147322980498,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTSYdu1znE8ShyLCe_O7xEOsro2w5PVC0El5tZS0ubHbtm5lj4kvmWjt7ZBvYx9KkiCusakyawPG6dKNqnCNQH3pdmJ4mQ0RjSfiHRgXsQ",
@@ -447,9 +451,9 @@
    "alibaba": null
   },
   {
-   "id": "458970a0e4b0",
+   "id": "dfac95802a04",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Urdu",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:13540814246960872786,headlineOfferDocid:13540814246960872786,imageDocid:3148120742257265702,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTljsnXOzIZsbH-KlF91rDSjRMmtk4RpFgFoi_tMqinX7qYxCoyaZibITY7tJaeTveN2w3zPIOSKgTJr65KDVha5Tm9oF2TD2cL-TTL3QUR",
@@ -466,9 +470,9 @@
    "alibaba": null
   },
   {
-   "id": "2ec645d391cf",
+   "id": "123eed78b489",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Hindi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:15041946885621970185,headlineOfferDocid:15041946885621970185,imageDocid:11136246037248309987,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQYyA90dJak3HvDKfYJwCKbZPbCw2djm2Mri6-SvpHcKFaU-Zu8M-d3eZon9CgAJo1y9RMeDL8qogKBfhiMwF0fe7e4XnuUl3VZHdnGUdM",
@@ -485,9 +489,9 @@
    "alibaba": null
   },
   {
-   "id": "a81ce55609d3",
+   "id": "0511a1a4af80",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Smart Double Wall Vacuum Insulated Bottle with Led Temperature Display",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=catalogid:6936725461848583379,productid:6476068170323765509,headlineOfferDocid:6076328376038337226,imageDocid:596195554936312689,rds:PC_5590348431136034265|PROD_PC_5590348431136034265,gpcid:5590348431136034265,mid:576462913303913714,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSoBr4b9T_zEse_IjXycSohkc3cBP4EfT1UmHxo10aypZLAkqmNOz2YX1cE6_1NkP57CSV-RGEi6NxT8Mym5za2R2XeuryeGe4pqLg1J532bOECeRtmDH63dQ",
@@ -504,7 +508,7 @@
    "alibaba": null
   },
   {
-   "id": "42ba026cc1b7",
+   "id": "25d28fd39f84",
    "category": "water",
    "site": "amazon",
    "title": "Porodo Smart Water Bottle Cup With Temperature Indicator, Up to 12 Hours of Thermal Insulation, Sports Drink Flasks, 500ml, Touch Sensitive Display,",
@@ -523,9 +527,9 @@
    "alibaba": null
   },
   {
-   "id": "325962ee1e4f",
+   "id": "2e630657d835",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Gujarati",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:15336431676053472131,headlineOfferDocid:15336431676053472131,imageDocid:8964629712807904242,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQeWx8xRDt5a0NLvuyCyQ621VhGccF-e0TSuLo0QvBSdKpKVLNMolW0w6ximRumTt3oPaCLZCmOkX8G2sNTsnFTPLRNmWFR0p13KROmZlE",
@@ -542,9 +546,9 @@
    "alibaba": null
   },
   {
-   "id": "ecae51565b41",
+   "id": "44cfa99eff29",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Tamil",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:13289872636153332169,headlineOfferDocid:13289872636153332169,imageDocid:5880470562258209586,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTE5rUO5-IuwVaj-04DwknyDdRT0MamzSHEfuwxRJrk4PxlFpULeBdMAzON6OiPes2NleE16H6skx59EnvHqzJ8IK3I6YH3bYVa150PniY",
@@ -561,9 +565,9 @@
    "alibaba": null
   },
   {
-   "id": "11ae6cebedd3",
+   "id": "3e8d220ff21e",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle Punjabi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:8818239004745072437,headlineOfferDocid:8818239004745072437,imageDocid:10597158136113890575,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRktEktZ3cuusoqlWckJvfmHi6WOXQ2l1YqBY2C2xY16_uewgu7lII9O72mxNM5ZZHODmaUeYm-r4pY1ZqAIDgPL-CmsaWmKEMwih7oVbM",
@@ -580,9 +584,9 @@
    "alibaba": null
   },
   {
-   "id": "06719d9ff3c5",
+   "id": "0ac57d48ba7d",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Multicolor Smart Temperature Water Bottle",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:2910048524398508621,headlineOfferDocid:2910048524398508621,imageDocid:15946040878275475640,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS8yHqYDF5gOsmme5qYqnryPFOPh4kYJLpw9Q5NPFpZEzbiuMI57IESVYZMTdfCNSJhgyHsaVR1yyc5LCIIeZwodi_yw8dU26aYIEP8bNE",
@@ -599,9 +603,9 @@
    "alibaba": null
   },
   {
-   "id": "17edbaf812e8",
+   "id": "2a43add4f6dd",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle English",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:8418099090129601646,headlineOfferDocid:8418099090129601646,imageDocid:10359268379808808845,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcS7fW4UXZxv0DQVfFArtBCQWPyV1mBwVQAwQ4VJdWpJ_rJoOfqtigG-j_Poc_8mPUOaUSSEEi_h0scGd-sKgWD6xuSs1usr9P4LUEJfyBo",
@@ -618,9 +622,9 @@
    "alibaba": null
   },
   {
-   "id": "5d63c72d8377",
+   "id": "2e76488c2eec",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "زجاجات عرض درجة الحرارة LED — زجاجات ذكية مخصّصة",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=catalogid:14968781566859407247,productid:11488343436723497828,headlineOfferDocid:13888839425959322069,imageDocid:5387538934936323747,gpcid:6482562842523453640,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcScQs3SfKVL-DVhjQpUzYMrxgkLl7P9WAp7jonBBEnzY6SsCi1S-qs3rdcd2pmlbUjyT9qcTodnSphfg24e7h9X-QRBqh_STafBv0YwmRk",
@@ -637,9 +641,9 @@
    "alibaba": null
   },
   {
-   "id": "81fd3ae16adc",
+   "id": "18a6e1570fa6",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Black Smart Temperature Water Bottle Bengali",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:15344087615076727148,headlineOfferDocid:15344087615076727148,imageDocid:17122881683491165197,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRoH6ox4y_nM64xBgtmkYJ8F9Kas1IhK_Gzbm_hkpEAAeMHFkC-OnJdXv3BCNWixo5tKVGkogETgbHtyxL9S9w8ezD4W-K-bzuyLjsdGUY-",
@@ -656,9 +660,9 @@
    "alibaba": null
   },
   {
-   "id": "ff1e37be3155",
+   "id": "5ae034f1caf3",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized White Smart Temperature Water Bottle Kannada",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:16578398136055313466,headlineOfferDocid:16578398136055313466,imageDocid:7571243575929421303,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQBFcDmuGvfM7FJUQV5Jk2-mdd8RRI1-T9vBI4N-yAXxzvjRefzppDnOi3R4G5fsg0Nu2O5nC6BO9ONe2_iIbEJz1lDy_7JJJmlJWnqkd4",
@@ -675,7 +679,7 @@
    "alibaba": null
   },
   {
-   "id": "83a844ff4d57",
+   "id": "4b1c8cc002df",
    "category": "water",
    "site": "saudi",
    "title": "مطارة ماء ذكية حافظة للبرودة والسخونة بسعة 500 مللي أسود | Porodo Smart Water Bottle with Temperature Indicator",
@@ -694,9 +698,9 @@
    "alibaba": null
   },
   {
-   "id": "f1b415e7cdd6",
+   "id": "4720118aca79",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Bengali",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:16031058089376210707,headlineOfferDocid:16031058089376210707,imageDocid:10934642510867831817,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRBcWKN3m3lIVAulxgIojPwoN-q53VIWpRU2zFt_IRWHOwYWi8Wlqrbnpyg0lnIOGMjsJV--NlISlp-WMMgQnQlR1JuIzvEg-zgXOV9QWE",
@@ -713,7 +717,7 @@
    "alibaba": null
   },
   {
-   "id": "ed1c89740adc",
+   "id": "5bf65c32ffeb",
    "category": "water",
    "site": "saudi",
    "title": "مطارة ماء ذكية حافظة للبرودة والسخونة بسعة 500 مللي زهر | Porodo Smart Water Bottle with Temperature Indicator",
@@ -732,9 +736,9 @@
    "alibaba": null
   },
   {
-   "id": "6ff2304bfe32",
+   "id": "a998d506b1bf",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Telugu",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:9947407272153768119,headlineOfferDocid:9947407272153768119,imageDocid:16874642602585468148,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTMXiCtwS07pFL_YxziWvYgo4JWChiV84Z_wQYK2PGp9srHwKEukmrXUVPa8bEN7eWvJLl4-n4g7NDD1dRCBvTQ9bAFn0xGuztfe0_0Ue0",
@@ -751,7 +755,7 @@
    "alibaba": null
   },
   {
-   "id": "72bae90b0c6d",
+   "id": "b986ac64a5fe",
    "category": "water",
    "site": "saudi",
    "title": "مطارة ماء ذكية حافظة للبرودة والسخونة بسعة 500 مللي أزرق | Porodo Smart Water Bottle with Temperature Indicator",
@@ -770,9 +774,9 @@
    "alibaba": null
   },
   {
-   "id": "b56e5e326133",
+   "id": "cbff107349b6",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Personalized Blue Temperature Bottle with Smart Display Tamil",
    "url": "https://www.google.com/search?ibp=oshop&q=smart water bottle temperature display&prds=productid:6063848733126936316,headlineOfferDocid:6063848733126936316,imageDocid:16761821309310131428,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ9fDVvPvC11vPjZt0lOLtFf8KrghaNOQZmWtxO_2u8g6wNhXn_V9XcpIlREURX8QE6z3WK9AGqAMDlWUbc-zybIx0YmDINa6Tv6S6JTtY",
@@ -789,7 +793,7 @@
    "alibaba": null
   },
   {
-   "id": "cac406be902b",
+   "id": "a21259992247",
    "category": "water",
    "site": "noon",
    "title": "500ml LCD Temperature Display Water Bottle Stainless Steel Vacuum Thermos Insulated Cup",
@@ -808,7 +812,7 @@
    "alibaba": null
   },
   {
-   "id": "f4a32b75e711",
+   "id": "f86dd6552155",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة مياه ذكية من الستانلس ستيل بشاشة رقمية لعرض درجة الحرارة من يلا جوي",
@@ -827,9 +831,9 @@
    "alibaba": null
   },
   {
-   "id": "28d9a1d5d01d",
+   "id": "3ca8cce2e959",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Tease Smart Heated Mug Kit 2.0",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:5473019793121719247,productid:1989553448886240821,headlineOfferDocid:15759624302872143481,imageDocid:16301473064920129705,rds:PC_8934707941898551534|PROD_PC_8934707941898551534,gpcid:8934707941898551534,mid:576462809540981837,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRb8Av2Wbx_njbzFfoEE4zan3_edxWO3kKrEGxh7zTbLGXtYhTTUWHr6QQULU-5kvf0OnLnETJF9GNSFrcdqFwGEE1I_MXEZCpnTXkL6OUHkqIpjS-8Tny2IQ",
@@ -846,9 +850,9 @@
    "alibaba": null
   },
   {
-   "id": "45234c92cf80",
+   "id": "58e261ea90fc",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO Heated Travel Mug S5 – Self-Heating 16oz",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:8909505668952237756,productid:4198626304017104538,headlineOfferDocid:4162581763642949244,imageDocid:2660336060502776781,rds:PC_9908865575678226507|PROD_PC_9908865575678226507,gpcid:9908865575678226507,mid:576462839788573805,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcR2QWfDLSMsp33y27465Oeu4yW8ImQ-E4Q_Y7i342lUai-N3CxuD0fsM0LKWr5KDUMEuE8k9PN1X2xewqs8laNlcbkrIyxp0yzGx2g2FkUVzPtYxlmJa83k",
@@ -865,9 +869,9 @@
    "alibaba": null
   },
   {
-   "id": "4a0e8882306a",
+   "id": "e25efdf193b5",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Self Heating Coffee Mug, Smart Heated Cup WarmerOff White-12oz",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:191579213624436868,headlineOfferDocid:191579213624436868,imageDocid:7338041197565228643,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTyQhIhylf-fjFjfDjdNXBDQ-QqWQB5CMUrDfQTQOWErkyc9fmFKBVAMBtWtm-f65EADYT2LxIyWhYxGDyGPVO_e5Y_QFIAm80N4uDTh6HzdOSBvTD8WYvuIw",
@@ -884,9 +888,9 @@
    "alibaba": null
   },
   {
-   "id": "8d3c69ed68d7",
+   "id": "c2c4f87f83aa",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO Heated Coffee Mug S3 Ultra",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:11558404963768064059,productid:9729280982444988986,headlineOfferDocid:6091951099191248326,imageDocid:1955673723563779081,gpcid:3129998288188526825,mid:576462881588392479,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRnS7vcuMgsVX9qCWr9_7Nk1_EmkMXA9oANi4miYnHzeTZY6QeW7kxBaV-hdMEENX5MTcqmBziAfj-Ul7fbGcoFdNnsOepdu1ygv-aV8OQjWt9DtPPcoN_NGJMU",
@@ -903,9 +907,9 @@
    "alibaba": null
   },
   {
-   "id": "f41f7f1f5246",
+   "id": "5d53adb84bf2",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Rechargeable Self Heating Coffee Mugs, 150 Min Battery Life, Fastest Heating & Adjustable Temperature Controlled, 14 Oz App-Controlled, LCD Screen Sma",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:17798283652655474568,headlineOfferDocid:17798283652655474568,imageDocid:10051857437500537546,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRfntwcy_I-BfnzTGPwP468uq9pme87cFNxeb6oF2M3eHifYN5RvPzbwQMwT3_6welB3pV3mXoZPUbZKHX4OMmYMBrgOIY6WA",
@@ -922,9 +926,9 @@
    "alibaba": null
   },
   {
-   "id": "381277002258",
+   "id": "fbffeb1c9ddf",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Smart Mug,Self Heating,Temperature-Controlled, Self-Heating Coffee Mug.LED Real-time Temperature Display. 180 Minutes Maximum Battery Life.Smart Coffe",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:13058284194625671569,headlineOfferDocid:13058284194625671569,imageDocid:14269178483789075044,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSCjYUmB1ZvSfZyKB8BPLjCpKgap_hFOMyfMdztX-Qagi7XWldBGm7a-DM6SIPnRmHVw9svDCYFHCQN3bC_81mzRzOPIR35",
@@ -941,9 +945,9 @@
    "alibaba": null
   },
   {
-   "id": "f76827635e0d",
+   "id": "92f58ab5dddf",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Ciups - Self Heating Coffee Mug, 16 oz, 4-Hour Battery Life, Smart Cup, Temperature Control, LED Display, Black",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:13018882968279384377,productid:1250806364468406220,headlineOfferDocid:3629574693496348986,imageDocid:17621898203561775012,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQ-bHWLMKJ3BAN19TT1OfM0Qe4ZaRV5EPoVdfjoOpF5CIAN52-lEx9TE_ZKrrJQfzv6NrvtxwhSQiXXBZZOePkWyfqyTr3RygqYLEhnPZIBY8xoF8QsXgj91w",
@@ -960,9 +964,9 @@
    "alibaba": null
   },
   {
-   "id": "6a8713bb9032",
+   "id": "0df896e71ef0",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO Self Heating Travel Mug S5 Pro",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:13174330529106177126,productid:5446236057483618106,headlineOfferDocid:14600292251643062631,imageDocid:6015541277141105454,gpcid:7060620253118245061,mid:576462895411320031,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSuqQ55-BIWzYJkdZ-sk8RLtY-fXoTnaZ46BjQYC9Gue9CfQPGDSISp7LNKaUZzey0R3d3J-Q-g02wGUPOhxejbslSNcVPicqaxO5WagXZJM92ieMHqW8I_",
@@ -979,9 +983,9 @@
    "alibaba": null
   },
   {
-   "id": "e9f57d801f19",
+   "id": "4c38740f714f",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Kepwam Heated Coffee Mug Rechargeable, 16oz Smart Mug with 3 Temp Settings",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:7760605673565828728,headlineOfferDocid:7760605673565828728,imageDocid:10202891957171711499,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTcv0lkO1jxgwPKDPfhLbUM_UF8xYei4WbhvYMN2NOHUL9v0ZIguceM44-Ep1yuDuCemVE57rbetLOklC9PpS23RSQfTNJ_",
@@ -998,9 +1002,9 @@
    "alibaba": null
   },
   {
-   "id": "53b6ea04dadd",
+   "id": "166a54894bf4",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Ciups - Smart Heated Coffee Mug, 16 oz, 4-Hour Battery Life, Cup Warmer, Self Heating, Temperature Control, LED Display, Black",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:1694289998754426492,headlineOfferDocid:1694289998754426492,imageDocid:3819593903520984718,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR0PEUK9SawvgWQ3Wnb9H1v47d2pLIQhjKbUqWBa7aT1dfVbGLJoC3bgqX75Q-WIyJuyyRo49oCdNWJF05E7pYoxQ6s7pEHVA",
@@ -1017,9 +1021,9 @@
    "alibaba": null
   },
   {
-   "id": "0f1a21bab0b5",
+   "id": "0c248258542c",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Ciups - Smart Heated Coffee Mug, 16 oz, 4-Hour Battery Life, Cup Warmer, Self Heating, Temperature Control, LED Display, Black",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:7995115553870456291,headlineOfferDocid:7995115553870456291,imageDocid:3819593903520984718,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR0PEUK9SawvgWQ3Wnb9H1v47d2pLIQhjKbUqWBa7aT1dfVbGLJoC3bgqX75Q-WIyJuyyRo49oCdNWJF05E7pYoxQ6s7pEHVA",
@@ -1036,9 +1040,9 @@
    "alibaba": null
   },
   {
-   "id": "4f846c093be3",
+   "id": "6c97fd00611b",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Capacity Stainless Steel Car Heated Travel Mug,Electric Heated Travel Mug 450ml Smart",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:15035844605055158889,headlineOfferDocid:15035844605055158889,imageDocid:6665960263684179082,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR6LaV6U0ykJGCmT6I6Bol8wW8QXwu3xERPBnn48jZc4Tgap9EVVYrojEILshRLMScrPfUPcWOa-0qY_RCywGvd9tm0FRh6y18Ig6bvK9YY",
@@ -1055,9 +1059,9 @@
    "alibaba": null
   },
   {
-   "id": "dddf891231e3",
+   "id": "f35a1ff1dafd",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Glowstone Smart Mug – Self-Heating Fine Bone China Coffee & Tea Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:15305067742089116071,productid:8137829617296481299,headlineOfferDocid:10040894397132062142,imageDocid:12893663055890056661,gpcid:12487518556998261771,mid:576462919129867691,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTGsu_hCHO4Psk9h8n4u-u0PBn-vg1L3JDfgWh4MvDCJv2TmrUZ5uKYEU0TyYfX2PL-OYDKYK459FK4ty3PTv3cDAuecYFFlA",
@@ -1074,9 +1078,9 @@
    "alibaba": null
   },
   {
-   "id": "e39905f5aac4",
+   "id": "a18dc180c005",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO 14oz Heated Coffee Mug S3 Plus",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:7151927775656694117,productid:12261208836316653049,headlineOfferDocid:2300647325295425636,imageDocid:14802475451627281805,rds:PC_2863986413384414006|PROD_PC_2863986413384414006,gpcid:2863986413384414006,mid:576462839788671410,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRkQ8oxTrhZZbDUl-2Y6FrWH9AjYBGZn2wm6BZT7-pn-5SM18H1pIeekM-NGZ-483APdD_0iER7jFX2KdLNELD6A1i4hkc-XT2ai2I6yoMcoDzlwqP_GuXr47c",
@@ -1093,9 +1097,9 @@
    "alibaba": null
   },
   {
-   "id": "70ed6f6b4aa0",
+   "id": "a0d0c6e53f47",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Supsonic 16oz Self Heating Coffee Mug Smart Heated Coffee Mug Faster Direct-Contact Heating Up to 149F",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:10920910300984386898,productid:1628919956992172716,headlineOfferDocid:9886694723432064893,imageDocid:15215988421444343436,gpcid:2922720897365346870,mid:576462576880726317,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTkc8165qT-ir0W2RTceLDkbo11B0RCN5J-1u9aums1OXYNeYzU_mcdgAqxszlUm_Bc_3eg9fB_om7oFM8VdmVUGdUPgOMfi2PbHxXEgw0TcEYT5bLP-b_9",
@@ -1112,9 +1116,9 @@
    "alibaba": null
   },
   {
-   "id": "2a511c0e8720",
+   "id": "a607f33354a2",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "THERMACUP Premium Self Heating Coffee Mug, Temperature Controlled Heated Cup, Long Battery Life, Portable Electric Mug Warmer, Stainless Steel, Gift",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:4707083161883319287,productid:15779622472118534794,headlineOfferDocid:14126089057331259856,imageDocid:8999417270365531863,rds:PC_752798591984377290|PROD_PC_752798591984377290,gpcid:852677419207419490,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQM445Ww-NylHszVuTVUK0ySga_od1ZIOyJbzI-cqltzmogSgAGL9bzbKrdiAW6UrEbp5SDw1hl-zFNOswBPToKdIk2rw4j_FNJN6O3bIU",
@@ -1131,9 +1135,9 @@
    "alibaba": null
   },
   {
-   "id": "2aa87ca1b491",
+   "id": "1e1ee152382f",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Ciups - Self Heating Coffee Mug, 16 oz, 4-Hour Battery Life, Cup Warmer, Temperature Control, LED Display, Black",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:831183032713645427,headlineOfferDocid:831183032713645427,imageDocid:3819593903520984718,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR0PEUK9SawvgWQ3Wnb9H1v47d2pLIQhjKbUqWBa7aT1dfVbGLJoC3bgqX75Q-WIyJuyyRo49oCdNWJF05E7pYoxQ6s7pEHVA",
@@ -1150,9 +1154,9 @@
    "alibaba": null
   },
   {
-   "id": "c1370585775b",
+   "id": "bd1cf5b18b4a",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Self Heating Coffee Mug, Named Best Mug Warmer by CNN Underscored, Heated Mug with Charging Coaster & Lid, 5 Heat Settings, No App, Gifts for Coffee L",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:10437225253536230468,headlineOfferDocid:10437225253536230468,imageDocid:5850708947216234242,rds:PC_752798591984377290|PROD_PC_752798591984377290,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRwy7SHWhTB9JGivjbOmbX0hPxxpAOLVjDXdJeFGGC2MOvXFa4WtZKk5Dlr2HyqVNiXrCRHGeDQTAjQnndG2rrup_UJXVdy",
@@ -1169,9 +1173,9 @@
    "alibaba": null
   },
   {
-   "id": "c011cef161a6",
+   "id": "c7e0f4ab1830",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Nextmug Sunshine 14 oz",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:18245273842138773893,productid:6778852348875449229,headlineOfferDocid:4123226158055258874,imageDocid:13661471865654830734,gpcid:17810190913862280827,mid:576462919431940795,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTjERUOfgUp8aKszstjIvmg0xePGvYXyGCoJK2GD0E5o5oWUqD7pbrmC6JwvxkK1MwuK7baK4Z6DoUXNFqKtVocwElmnaCF3vi96rqKax6mFHo_vVgyTe0g",
@@ -1188,7 +1192,7 @@
    "alibaba": null
   },
   {
-   "id": "c5aad1619dbe",
+   "id": "85554d66e7b8",
    "category": "coffee",
    "site": "amazon",
    "title": "Nextmug Go - Temperature-Controlled, Self-Heating Travel Mug (Burgundy - 16 oz.)",
@@ -1207,9 +1211,9 @@
    "alibaba": null
   },
   {
-   "id": "edf46b8eac94",
+   "id": "0876af883380",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Brookstone Smart Self Heating Travel Mug & Wireless Phone Charging Station",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:12458252351595838580,productid:662640411352051068,headlineOfferDocid:12876493964667526041,imageDocid:7484229671094240049,gpcid:4155797970357345383,mid:576462874581800250,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTrUgbsUvQAc1xrbB1seWIjCSy2Hx9OHgpSSq2grzwXW-CVEmK8GG_bHpTypZWIzJnLgmCAY7naXvmfVX3tTtntRkMYoZHGPQ",
@@ -1226,9 +1230,9 @@
    "alibaba": null
   },
   {
-   "id": "48ff934b3c6a",
+   "id": "709f0ff72f96",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Heated Coffee Mug, 20oz Electric Temperature Control Cup (S3)",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:12787085680841984169,headlineOfferDocid:12787085680841984169,imageDocid:15100648416011324406,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSQ4WlNm7qZFpjQ9jBOA2ucXLPSPjPk-9Z5UI2Uh9rEqgQzsEwUyLMkSitvm_I7ZxkvzTv1_dQrxzXGOEZ27z8kF_Mq2EWi9A",
@@ -1245,9 +1249,9 @@
    "alibaba": null
   },
   {
-   "id": "4c3c431d6bda",
+   "id": "8972a3a2f379",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Heated Travel Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:11547491765343546917,headlineOfferDocid:11547491765343546917,imageDocid:540133467101408446,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRsUHx9me4NhITkSPln4o5Af41jhFXVwrl1bFmE3b1d32qjFuTsMdXg7PjJBm5fydfP0bGGyW2X9D0afgEgrt7BeQKYX7JGbxXj2SdMt7K5Zf38wNyH1KnLCw",
@@ -1264,9 +1268,9 @@
    "alibaba": null
   },
   {
-   "id": "14308d5b7c17",
+   "id": "1ce563a3d4ab",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "450ml Smart Electric Heated Travel Mug, Portable Temperature Control Water Boiler with Auto Shut-Off, Low Noise Coffee Warmer for Car, Camping, Truck,",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:5134904539799247457,headlineOfferDocid:5134904539799247457,imageDocid:48968759035037878,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR98pVYPtKriWokiuqw8YDy_vEeXcMuGNBGE3fkmOFG4xfHm-0pVFFXoa9a8zMqNQEK3BCpXJa8MIF5rJZHMdzCsFIisRzh2Q",
@@ -1283,9 +1287,9 @@
    "alibaba": null
   },
   {
-   "id": "b172e2cc27d3",
+   "id": "5059467cf61e",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Kepwam Self-Heating Coffee Mug T2, 16oz Electric Heated Mug Hot Up to 149",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:15103391985787870240,headlineOfferDocid:15103391985787870240,imageDocid:16110559932269044413,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRXLIa7vtul8LBhD8a1Lz5jQRPn6jaL-3QHCp8kaI2I2NdbzaTraFMIbe6M47NZdI0DoUX7ERzOh_4DR_YEocXY381hN737",
@@ -1302,9 +1306,9 @@
    "alibaba": null
   },
   {
-   "id": "817b332271a3",
+   "id": "620887885da8",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Smart Self Heating Coffee Mug,14oz Temperature Control Coffee Mug,Hot up to 150F,Rechargeable Heated Coffee Mug,Up to 6H Battery Life,Coffee Cup Warme",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:13134369541040303749,headlineOfferDocid:13134369541040303749,imageDocid:174795163521734353,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTzhEm9fqE38H41OaELQxfT25tIojnMckdxP0YT5bp3dCsP9Nxpdmjj8nfheNA_3nkecyppQgFtQi4gaxzKxZXZx3pKTH4YJA",
@@ -1321,9 +1325,9 @@
    "alibaba": null
   },
   {
-   "id": "ae6c059bed2e",
+   "id": "1bad8c921946",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Ember Mug² New Temperature Control Smart Mug 2, 414 ml, Black, 80 min. Battery Life – App Controlled Heated Coffee Mug – Improved Design",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:5956536078060693355,headlineOfferDocid:5956536078060693355,imageDocid:2161781413954962939,rds:PC_2726135307503660998|PROD_PC_2726135307503660998,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQdqY6LDvQ68_ZyJ2eJhBLCAHfXviA9t0jsUYrFA1z0OrHNjfmNyFjKZMvoKNFmOxpmafKWSGPRXT5w-8V7-Ln8SKtpVeol",
@@ -1340,9 +1344,9 @@
    "alibaba": null
   },
   {
-   "id": "24c2c40b4141",
+   "id": "d6a2466104cc",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Nextmug Go - Temperature-Controlled, Self-Heating Travel Mug (Burgundy - 16 oz.)",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:8864737722477760201,productid:4009683241398560278,headlineOfferDocid:10368345016756645371,imageDocid:6255049589583978504,rds:PC_6645523030739475331|PROD_PC_6645523030739475331,gpcid:6645523030739475331,mid:576462800658139742,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRDG1Xtqz-RuVDwdt0K-BAHeXuMH6k28T1lM0vE87k1dHMWa6ZLB1xpGTuNXBvYy8rfqwwiFu9nmjLqY1gpDHSC4apfMoTBtrDhJlZWX9mTGytVJt1EJN_G",
@@ -1359,9 +1363,9 @@
    "alibaba": null
   },
   {
-   "id": "b3222c13787f",
+   "id": "5f74cca32ef6",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Kepwam Self-Heating Travel Mug T3,20oz Large Capacity Leak-Proof Heated Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:16789546001067562816,headlineOfferDocid:16789546001067562816,imageDocid:6809289121359837435,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQ3sqCg74yTyneg-_ddPlIU4guB2YE6eIAwpAy33K340IZiGtZeEMY-sRGYNapJX9yUGzcR726JzAPzt0YudGngRIAsPgJ-",
@@ -1378,9 +1382,9 @@
    "alibaba": null
   },
   {
-   "id": "4d97edcea9e4",
+   "id": "d5b82df588e7",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "SmrtMugg 19 8",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=catalogid:3255729437514890527,productid:5309695660191098067,headlineOfferDocid:14917830878311560777,imageDocid:14803506904895095627,gpcid:9865195610894881568,mid:576462917143692488,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcRjySPfU6Y5ji5jLIrF-DR2UX-S1Jt1Rd5SchtgY6MrPrdN_WKZ86qCR8yak8SYSZXFE7eRS-Tn4i7imsi_Ub_z9qUMCAd_ilAnQUxtvUH1g7QTRwr8X8Xd",
@@ -1397,9 +1401,9 @@
    "alibaba": null
   },
   {
-   "id": "feff4f59d9dc",
+   "id": "fb5182f06ab4",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Smart Self Heating Coffee Mug,14oz Temperature Control Coffee Mug,Hot up to",
    "url": "https://www.google.com/search?ibp=oshop&q=self heating coffee mug&prds=productid:715750456467795561,headlineOfferDocid:715750456467795561,imageDocid:15000087368425991095,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTJ4NGfXSPTjTvEQtzNNz5tjbxsNqefJWprHSaptoqrlJmqwhNURXObn38Z6ZJrOwHAEjY3HqHChXtRDIYuN5Q7EPCOjiFXfuPIUTy2M7E5",
@@ -1416,9 +1420,9 @@
    "alibaba": null
   },
   {
-   "id": "a10108ed3200",
+   "id": "7cd30d220785",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Beautifully Designed Ceramic Coffee Mugs – Glossy Finish for Elegant Look",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:13413966840981158847,productid:4597382398962624694,headlineOfferDocid:13883157570685712019,imageDocid:1927918804400647232,gpcid:11219265100154768522,mid:576462531124765289,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSras6yr2pL2pZf3DEKZpEY0cFoEAac45ruMWEwGvmqVOxrf2XKm4xma-x_s-ktjuAhk3DRQ8vsAgVa__3jAxMhfW6Gb1IIV0hyg41t1cJFVhO9bZp7n2xw",
@@ -1435,9 +1439,9 @@
    "alibaba": null
   },
   {
-   "id": "1b5d40d09b4b",
+   "id": "93a6b8af5210",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Sublimation Printed Ceramic Mugs – Enjoy Hot Beverages in Style Black / 330 ml",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:9076056939664645244,productid:498033007851274032,headlineOfferDocid:16006418789913178308,imageDocid:9945834648505540103,gpcid:860270479377600990,mid:576462873289483271,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcR1MthuakbweD9L2edDzr9gElBZ6qXJW7df8rooMI0o-7J9cEwhhgAL3svsVHo6R_e4ae2NtBQcN7tordEd329fHRTv3jy__noEubsoJEY01Jc3GgGKIeXwIw",
@@ -1454,9 +1458,9 @@
    "alibaba": null
   },
   {
-   "id": "cd2fef31bd93",
+   "id": "9bb1e9b64f7a",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Premium Coffee Mugs – Durable, Stylish, and Easy to Clean",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:7888450304018934984,productid:11105515423026761732,headlineOfferDocid:7889782692942904553,imageDocid:3922088130021051843,gpcid:4965475361484953572,mid:576462873292689038,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQl6lBgVZ39ojyrvlNSmoc2mzValhqo1Qa4iDD6v_3_AqABjc-tOs1Cad5ta8Ax7O2Isi6Sl2f_d30IHcLgxDyTgMJw_UpbBiEO5CTkY9eV5uky3YXFaDEpDHE",
@@ -1473,9 +1477,9 @@
    "alibaba": null
   },
   {
-   "id": "174e5b1ed712",
+   "id": "784f21895588",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Premium Coffee Mugs with Glossy Finish",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:5894254052295632955,productid:7951692132895670051,headlineOfferDocid:7968622694012836697,imageDocid:14558275546548685158,gpcid:907037011363143455,mid:576462879323093585,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTpRy49GQVJuXON6cQnCefcIIcf-am9GsoKzXA0Iq8C4n8Dwc5qIJqmBnXTMaCsFlxafowrHvzIOIOiDVkwCQ8301kQHwMbQ_usJPj9rcT4mL7R94_Y6ESfCA",
@@ -1492,9 +1496,9 @@
    "alibaba": null
   },
   {
-   "id": "11c57f905fac",
+   "id": "e507e265c520",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Stylish Ceramic Coffee Mugs – Perfect for Your Daily Brew",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:8512832154775401323,productid:7368419043710776788,headlineOfferDocid:1962002421886143082,imageDocid:11866135186628367706,gpcid:4791209706768097950,mid:576462873286613916,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRdwwHydsxPy9uISTZWs1Vsc2FjsIrfgs1meNZ1X-zxxEtW3Ll5W1Q1pbhuQ8Y1kAamJNbhagGXiEQEV7frsntKmdQTc4AsIiF9_zyXq5j7RKHbj-Bd-PKEzw",
@@ -1511,9 +1515,9 @@
    "alibaba": null
   },
   {
-   "id": "fb0992b1fc74",
+   "id": "6322da50efa7",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Coffee Mugs with Long-Lasting",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:5437551826114652633,productid:4092699013719669461,headlineOfferDocid:7929788365086340564,imageDocid:4946224027832367176,gpcid:179789688377816894,mid:576462881114535135,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSzs9KvyIBjva0YYsWZWfS8nduLS9UbGhNAr9-SwnFK-OdS9-XnmIIITTss0wFxr4SP228PokeQQzpGUIEseW2Bl4wdXT-ur6LBpuag6RX-0AYSiFQYmwGkpw",
@@ -1530,9 +1534,9 @@
    "alibaba": null
   },
   {
-   "id": "ba1b6f29532e",
+   "id": "c51a84175f96",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Modern Coffee Mugs for Your Daily Brew",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:6960846308863856266,productid:14629953137425346204,headlineOfferDocid:18163575521019086597,imageDocid:8737889220345344962,gpcid:14656523536411686728,mid:576462538088408337,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRFrZ8A6YHaaJ2H6FDcW2aMw7ESCKz3QQSM-AviXeXqSKw69kHWqDQwYazyLzvSv9Np_Hc-F8Qzx2S7r6cVvr1P_uIzmCESwf0gQRNRlf6jaWyS7YY4CNTfYA",
@@ -1549,9 +1553,9 @@
    "alibaba": null
   },
   {
-   "id": "a06d52150e32",
+   "id": "aa9416fbadab",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Designer Coffee Mugs to Brighten Your Mornings",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:3708463752180765719,productid:5316711793260801263,headlineOfferDocid:3722737714770899298,imageDocid:17705452532166479912,gpcid:16160187105258213803,mid:576462538073450592,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQQqmsymrodZhCAvhDKKdzM_jfpkucUUEEXzCJvjrclUMAlWof_6J44XSXUpuI8hBX7XkLgkZoNTn4frXef6n7BwKCmujhXqnbvAO9foqiCs8dIIdIkLbuW7YQ",
@@ -1568,9 +1572,9 @@
    "alibaba": null
   },
   {
-   "id": "312574ef9433",
+   "id": "4adc743b51ae",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "'Chevron Waves' Handcrafted Ceramic Tea & Coffee Mugs",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:12171957930112061231,productid:5748640554673267868,headlineOfferDocid:8680086717687031556,imageDocid:3346041259349534281,gpcid:717588407998615447,mid:576462849382951252,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTmAbTCytb5ySIY2hGgL1Vk_oA_pkrEoyl18rrgWiWr4Sj_ZSVh9lpLa8SMbbrbjJbZCQ0ZEsIo6bmrnCWCPAawY3kUoLBhbSv8btW-RrFK3dc7PnMp6nJ2wA",
@@ -1587,9 +1591,9 @@
    "alibaba": null
   },
   {
-   "id": "24ead60ded39",
+   "id": "f5c52aa8b214",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "ExclusiveLane 'Midnight Ribbed' Ceramic Tea And Coffee Mugs",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:9981224503226784062,productid:11686816377260870623,headlineOfferDocid:11088069574098275137,imageDocid:12443768470908667222,gpcid:841962268704194215,mid:576462867371545366,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQhTL6w5Iv_pY771V-n8F8h7EaZyeRI_r0lvcavfsS7gTZwFpl83OmiuJz2CxQrg94AV3_7_sE0X-afN0uij_GBQp4LZ6dvAXZjdwZjee8B9z8VPP04rOJj",
@@ -1606,9 +1610,9 @@
    "alibaba": null
   },
   {
-   "id": "2ea59c06924e",
+   "id": "d1f822118d81",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Ceramic Coffee Mugs Print",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:7259508340148507069,productid:5554099351417292748,headlineOfferDocid:949916334856917323,imageDocid:413269647614271482,gpcid:10359530102845186480,mid:576462581520794722,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS_cq4llC2HAYJtp9t_8RCwxThpALZ_9Gm7mtBViREzPPT1lhP_yYAGfoO4Pu04iQx-RhDj8QhRkT8qBM6MPixUg3yNNZApsN5ZQufYQxyNz1ujJk76xOhGevU",
@@ -1625,9 +1629,9 @@
    "alibaba": null
   },
   {
-   "id": "74ff1fabf56d",
+   "id": "ed5af0d1d75b",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Glossy Ceramic Mugs Coffee",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:11901353300514511046,productid:15073568133813655739,headlineOfferDocid:426200922425634706,imageDocid:13995146087980116596,gpcid:9030849032204254440,mid:576462874586794388,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSw14ol6lTKtAdTubYcjpsp1UmXaE0_qSywYIpXl3T2_IazAldATudQhnhM3pIssJ3HxSyUAsIo6zrcfkH-8vEXLHYzJ4c4RHFUFwPHeztFDwKUGAuF0AUqo90",
@@ -1644,9 +1648,9 @@
    "alibaba": null
   },
   {
-   "id": "adf0c9b11ee6",
+   "id": "ee608bfd0afe",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Coffee Mugs That Make Every Sip Special",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:12102761724109903917,productid:5650580152291844982,headlineOfferDocid:16318423969830287689,imageDocid:15657619099378006042,gpcid:7441686104998192592,mid:576462581531433741,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQ7LybLprKkqdsu3kRfK8R4WJetl88W0RpKmCCbRwU0qSg9yt9abbGEPDffGb0NzJC9JKlCHwVpraP7bk2e4ZhGyTDOEvkYr8zIlc65V0oX0PXOATh72M_kfg",
@@ -1663,9 +1667,9 @@
    "alibaba": null
   },
   {
-   "id": "c37977425012",
+   "id": "996e160fb24c",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "'Pyaari Behen' Ceramic Tea & Coffee Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:8215433148719266358,productid:6818781088303665954,headlineOfferDocid:11701715877679417598,imageDocid:1932496558991219472,gpcid:9663503983266251779,mid:576462912503208156,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcShre2UnlYoFsn6zSpsetQKUS_CX19kdTeKl_zsKQZR0YV7nREiEFNu8kXt_mhJGLMTL3LiQ2pj_duOPJy6uOAhzXaDu3T3h1uTNgVwHfpB",
@@ -1682,9 +1686,9 @@
    "alibaba": null
   },
   {
-   "id": "fd8f0e94c891",
+   "id": "f6056c079a5d",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Ceramic Coffee Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:11877467287884352346,productid:3798499478323691685,headlineOfferDocid:17340219865389138379,imageDocid:961284682151221232,gpcid:10477448919493597157,mid:576462915707008846,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR1nMWAVkbrwDwqej0lgrIfSFl8PqkfZVqPJM_EsL8w-iPTkl88wFLzOX9vEWb0zwRptrCY9rDwhMlYlyda7ZkTn2m0ikDWaIv-0fyH9umW",
@@ -1701,9 +1705,9 @@
    "alibaba": null
   },
   {
-   "id": "fd0d8b438daf",
+   "id": "6aef9f59c9e3",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Skye Corewijn Wave Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=modern ceramic mug new design&prds=catalogid:8584024219803809925,productid:18432472261944965214,headlineOfferDocid:13072792245865909162,imageDocid:3385199639527369452,rds:PC_11715288575894371954|PROD_PC_11715288575894371954,gpcid:11715288575894371954,mid:576462879840911498,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR0sqaFsGoVMP5YeuW0IH_CVX4EHyLfpHYzj0xKVBnOVgql3WudOVstJWRCgaznnC8NTz3qkGNuZ_z3T3PLkWWXN5GwyOGXiHLvkNHkCaHKLGK_1nTp3rcGv8A",
@@ -1720,9 +1724,9 @@
    "alibaba": null
   },
   {
-   "id": "48010dadd181",
+   "id": "3ff5671dc16f",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Marez Smart Tumbler",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:17923518347411273620,productid:2316932404266760116,headlineOfferDocid:18025501216942756958,imageDocid:11980505931876066774,gpcid:10666366570755297803,mid:576462915706445213,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR-yI84iwiDpV8xNTI8KNKvK1gRTuqjTct4fkwixUQY6ymovesZfMeC27ke58DGJeMP6ee4SbDQ31YzhZ8np5J8RdELfkEHCOnGxlIeyXpfsmsscN0z4t7aDA",
@@ -1739,9 +1743,9 @@
    "alibaba": null
   },
   {
-   "id": "3b8ed515d035",
+   "id": "7e0efed5924e",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Copo Térmico Inteligente 450ml em Aço Inoxidável com Display de Temperatura",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:1170464006788214441,productid:13821240605256461928,headlineOfferDocid:10168258380344223934,imageDocid:12115249403973532457,rds:PC_10932802626576815108|PROD_PC_10932802626576815108,gpcid:10932802626576815108,mid:576462808593039238,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRWeKKliFCndxQ84GDbwKhFnvbJjviWMVLYiydniYm0M5n0ODrtXwi93TTGJW_fRnYm1LCr8vbJiRx56efu9TjPL6tRev5Qi9LarzAPEH5h22_U5nIiH6awVw",
@@ -1758,9 +1762,9 @@
    "alibaba": null
   },
   {
-   "id": "652a3ac80717",
+   "id": "c6efdcff639a",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Homealexa 500ml Coffee Cups Travel Mugs Water Bottle Vacuum Insulating Cup 304 Stainless Steel",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:13910491338067306620,productid:12779644704021321089,headlineOfferDocid:3392224896844676627,imageDocid:762212750871853745,gpcid:11273518709958744332,mid:576462918076953178,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSZ2a75qaBOYlM4h4DkDDks7AJXopJ9ICWPQ63Pvi42dhVLdVAGGKHRSbB2wd5fliVHzwJ04b3wBVaHc4rwUU0Af57SQo9afg",
@@ -1777,9 +1781,9 @@
    "alibaba": null
   },
   {
-   "id": "bcb30e5a856d",
+   "id": "dd695fb31fdf",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Temperature Display Vacuum Insulated Bottle Stainless Steel Thermal Water Bottle LED Display Thermos",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:11972307465760123810,productid:17447230195283164765,headlineOfferDocid:8438536020639498670,imageDocid:8632773562593265105,gpcid:17061086699595433015,mid:576462914765890839,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSS2MlGasZPkqBRrM4qTjnH8_JrQZxYhc8LztXVVQ7C-XQDZF3uw5R1_Nhbh1P_oJhkBIQRjlfGozB_3pn91XKPujgbTnLgN8UittA9iwKWz08gxoh09otM_A",
@@ -1796,7 +1800,7 @@
    "alibaba": null
   },
   {
-   "id": "a9aa937b5e5f",
+   "id": "b4d258e664e2",
    "category": "water",
    "site": "amazon",
    "title": "Coffee Tea Vacuum Stainless Steel Water Bottle with LED Temperature Display :Hot and Cold Insulated Water Bottles Include Tea Strainer & Drinking Lid",
@@ -1815,9 +1819,9 @@
    "alibaba": null
   },
   {
-   "id": "6c9e02dd404e",
+   "id": "5d2200e89ca5",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "500ml Smart Insulated Water Bottle 304 Stainless Steel Liner Gold Temperature Display Bottle for Daily",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:1594108538985770422,productid:16363673374518140785,headlineOfferDocid:7920782204765630948,imageDocid:2733580334341840445,rds:PC_8099391856719050707|PROD_PC_8099391856719050707,gpcid:4968778729551196407,mid:576462887210442739,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTXOLpVCzNGj88Gm_d28k68cbDNWqHTuMZ97jZYS5hNXaS677vxXvO-TfGD6bGhKQugnS14BXC8eRqDGuXvrZR957vD1-gujf5pLMcKvWg",
@@ -1834,7 +1838,7 @@
    "alibaba": null
   },
   {
-   "id": "63475fb22603",
+   "id": "dc5e5eb1d390",
    "category": "water",
    "site": "amazon",
    "title": "جهاز تدفئة زجاجات محمول للاطفال اثناء التنقل مع شاشة LCD وشحن USB لتدفئة زجاجات الاطفال بلون ازرق",
@@ -1853,9 +1857,9 @@
    "alibaba": null
   },
   {
-   "id": "58d03b6d31ee",
+   "id": "c9efe513b27e",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "BURNOUT Temperature Regulating 16 oz. Smart Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:11189868991837405392,productid:9468272695844690896,headlineOfferDocid:17381802087233181622,imageDocid:11887082599622806577,rds:PC_17859350452164271182|PROD_PC_17859350452164271182,gpcid:17859350452164271182,mid:576462568161632960,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRNbbZ8hJuhGM423kMNF1QtMMoVQOXLZR41bCS3dcW_HBt3-Ip1SQW_b9ebc3arK6VnxcDOo8xAnzlseIRoR0cpnvslDkj6U8AmL8IfBUjgrFMaY-qHvKv9",
@@ -1872,7 +1876,7 @@
    "alibaba": null
   },
   {
-   "id": "63ea7c697e12",
+   "id": "1f5b3bd0218c",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة مياه ذكية بوست مزودة بخاصية التذكير بالشرب وجهاز تتبع، زجاجة عازلة للحرارة بجدار مزدوج مفرغ من الهواء من الفولاذ المقاوم للصدأ، مع فوهة واسعة،",
@@ -1891,9 +1895,9 @@
    "alibaba": null
   },
   {
-   "id": "99d86000ec9f",
+   "id": "ec319be5be70",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Maebata 51431 Thermo Round Tumbler Pair Vacuum Insulated Double Wall Construction",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:4340911649972548110,productid:9738913884997308021,headlineOfferDocid:2009108994885119725,imageDocid:701670161015964127,rds:PC_11580715177280851137|PROD_PC_11580715177280851137,gpcid:11580715177280851137,mid:576462917833348807,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQx1GAjC30101WMcmdDsBmAFqSO-IZx90d3KkbqqigxR3nlspceTorFv74CiC_cFWs_T0g9V4ffpOuP9uX3IEE_QGkSSg2LVEH4LEhZ7Fg",
@@ -1910,7 +1914,7 @@
    "alibaba": null
   },
   {
-   "id": "89a3021b0897",
+   "id": "169f7bca374c",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة مياه ذكية من ووتر بوست سعة 32 اونصة من الستانلس ستيل بجدار مزدوج لتتبع الترطيب وتذكير باضاءة LED",
@@ -1929,7 +1933,7 @@
    "alibaba": null
   },
   {
-   "id": "257ac7f4c592",
+   "id": "73209bca9378",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة ذكية مع تذكير بتتبع المشروبات مزدوجة الجدار ومعزولة بتفريغ الهواء من الفولاذ المقاوم للصدأ بفوهة واسعة بسعة 946 مل من ووتر بوست، أسود",
@@ -1948,9 +1952,9 @@
    "alibaba": null
   },
   {
-   "id": "d5fbb219cec2",
+   "id": "90089b04f9d2",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "MiiR حافظة مشروبات من مير 354 مل",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:1578633717804574237,productid:10855678110483891255,headlineOfferDocid:16090020729078816931,imageDocid:11751714625704625114,rds:PC_10646606479457814985|PROD_PC_10646606479457814985,gpcid:10646606479457814985,mid:576462676262192751,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRdS8N69xL8yt60V7U9utFoVzKbnIIcEjh_k6_RKv3dHP443xOuRZazW5vPcCT9XaDunFT20sb8ZXXwvkGdTp08t__x0U396YhLpfdwLidwmgdQk18AMG-3",
@@ -1967,7 +1971,7 @@
    "alibaba": null
   },
   {
-   "id": "6ff001283443",
+   "id": "0fc2bfb4fe6d",
    "category": "water",
    "site": "noon",
    "title": "FreeSip Insulated Stainless Steel Water Bottle With Straw For Sports Travel And School BPA Free Sports Water Bottle(Pink racket 24OZ)",
@@ -1986,7 +1990,7 @@
    "alibaba": null
   },
   {
-   "id": "52a866fc5a8c",
+   "id": "570215f7a8a0",
    "category": "water",
    "site": "noon",
    "title": "FreeSip Insulated Stainless Steel Water Bottle With Straw For Sports Travel And School BPA Free Sports Water Bottle(dogs 24OZ)",
@@ -2005,9 +2009,9 @@
    "alibaba": null
   },
   {
-   "id": "f5c5332f10e6",
+   "id": "a80a3de01726",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Thermos Outdoor Series 470Ml Vacuum Insulated Tumbler Rod-001",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:16844245657461898876,productid:12263560157972268927,headlineOfferDocid:12741014886848912287,imageDocid:13620996667521713331,rds:PC_17246771888269161452|PROD_PC_17246771888269161452,gpcid:17246771888269161452,mid:576462917821690641,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTMLyaQACbqoBXmDqtV76yT3L2IaPZDqDj35KKFNoB2_DV1ytluKrPm0DAEg7tjAyMZm-wvMv-gStnh-oNHIT3_JfaqIxq8",
@@ -2024,9 +2028,9 @@
    "alibaba": null
   },
   {
-   "id": "54b4b7197159",
+   "id": "8c37d77ae38e",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "THERMOS Stainless King SK1005 Vacuum-Insulated Travel Tumbler, 16 Ounce, Stainless Steel",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:15961839530232505928,productid:1335361614294194590,headlineOfferDocid:4717420545675272735,imageDocid:14937208946787423173,rds:PC_6856668220992240174|PROD_PC_6856668220992240174,gpcid:6856668220992240174,mid:576462913790509730,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT2rXRr5poRfguR8H1X3kKN3AYTkzzsRlj6wH-KFE3GkS64zb2eULvoS7z4vbEu5o-rtdfs4xE2DcmaV9UK4a0zQeXnVY3Jsy_mjWL5iSU",
@@ -2043,9 +2047,9 @@
    "alibaba": null
   },
   {
-   "id": "da4d94da8fbc",
+   "id": "655ddb9891bf",
    "category": "water",
-   "site": "saudi",
+   "site": "other",
    "title": "Thermos Outdoor Series 470Ml Vacuum Insulated Tumbler Rod-001",
    "url": "https://www.google.com/search?ibp=oshop&q=insulated water tumbler LED temperature&prds=catalogid:16844245657461898876,productid:12263560157972268927,headlineOfferDocid:17815574304983984016,imageDocid:13620996667521713331,rds:PC_17246771888269161452|PROD_PC_17246771888269161452,gpcid:17246771888269161452,mid:576462917821690641,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTMLyaQACbqoBXmDqtV76yT3L2IaPZDqDj35KKFNoB2_DV1ytluKrPm0DAEg7tjAyMZm-wvMv-gStnh-oNHIT3_JfaqIxq8",
@@ -2062,7 +2066,7 @@
    "alibaba": null
   },
   {
-   "id": "a33b3588191a",
+   "id": "a0841fb85d56",
    "category": "water",
    "site": "amazon",
    "title": "زجاجة مياه معزولة من الستانلس ستيل مع شاشة LED ذكية لعرض درجة الحرارة، 500 مل",
@@ -2081,9 +2085,9 @@
    "alibaba": null
   },
   {
-   "id": "ff5ea2695144",
+   "id": "fd0697d00304",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "16Oz Temperature Control Smart Mug, Self Heating Coffee Mug LED Display, 180 Min Battery Life - Hot up to 149 Fast Wireless Charger Base Improved Desi",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:8920029177883505848,headlineOfferDocid:8920029177883505848,imageDocid:9732149653881437417,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRR6r7nWeSNOEKnoVU0cnwOBxl78ly1n3Lvs3fI1UCM7HIg35eOAxz8mRC9JPj1BrdGCm_X97U8n6RQ0sGBKPSctZqc9_Jw",
@@ -2100,7 +2104,7 @@
    "alibaba": null
   },
   {
-   "id": "0b23d0c063bb",
+   "id": "138bf489e799",
    "category": "coffee",
    "site": "saudi",
    "title": "Smart temperature-controlled mug (promate) with heated coaster and 15w wireless charger, 560ml vacuum insulated stainless steel tumbler, 4 heat modes,",
@@ -2119,9 +2123,9 @@
    "alibaba": null
   },
   {
-   "id": "dbc539d569ac",
+   "id": "e78033830f09",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO Smart Mug S6 Plus RGB Heated Coffee Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:10143249411159166782,productid:7646895856052299559,headlineOfferDocid:6325568946545015803,imageDocid:7448495387232855840,gpcid:11293184803352498030,mid:576462839772811138,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS4UWsmUHIHwmdX97O8k7-DsfvnpTu3dNShVvHc3DZ5D54NsITXKpRU-QTZJJJ9PfzgTfuVGpbeGRVEJeIHKdaZStxx2KpjZsdIN5Puq-0z9lSqp0pDwcpULbHN",
@@ -2138,9 +2142,9 @@
    "alibaba": null
   },
   {
-   "id": "3f13b9b1c29f",
+   "id": "7c661094e62d",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Buuo Temperature-controlled Self-heating Smart Coffee Tea Mug Slate",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:790479448725144406,headlineOfferDocid:790479448725144406,imageDocid:992003469700280562,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRJT4bqclpjJyvozXMV1H0tCj61AhcFo2Ul5FKIVdB41timJ4s-UPA-6oeXOdK78R2M8_ABlOPW91f7TEw7d4WHQC7_SUrIzg4YSQwol7A",
@@ -2157,9 +2161,9 @@
    "alibaba": null
   },
   {
-   "id": "0d794faa8463",
+   "id": "a1aebd7fff09",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "كوب أبيض EMBER Mug 2 Temperature Control Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:17316251567386527897,productid:8777838756942129609,headlineOfferDocid:1473618730826255523,imageDocid:2161781413954962939,rds:PC_18075817663371795837|PROD_PC_18075817663371795837,gpcid:18075817663371795837,mid:576462581317250012,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQdqY6LDvQ68_ZyJ2eJhBLCAHfXviA9t0jsUYrFA1z0OrHNjfmNyFjKZMvoKNFmOxpmafKWSGPRXT5w-8V7-Ln8SKtpVeol",
@@ -2176,9 +2180,9 @@
    "alibaba": null
   },
   {
-   "id": "164970db3776",
+   "id": "1cb037b95ecc",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "emiGo TempMaster Smart Heated Mug, 12 oz, App Ctrl 120-144F Silvery",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:4695397683789037943,headlineOfferDocid:4695397683789037943,imageDocid:13368874237255372197,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcTqnU2fWH5ba3hldSF2mcJ1HiyoDyoutQEK6Jt3Qt0qYpVoeR_NCKkJjnjRby6TvHxAva4N8z3Vatv0Zzadz0uPALUjHjKyNqtVkGS9lInBXz0jRUSaZhi7KA",
@@ -2195,9 +2199,9 @@
    "alibaba": null
   },
   {
-   "id": "b88da503274e",
+   "id": "b88d93b5e6c6",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "ايمبر مج ذكي للتحكم في درجة الحرارة، 10 اونصة، عمر بطارية 1 ساعة، ابيض",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:13604578139726766901,productid:7358997208817015444,headlineOfferDocid:18094377211872963220,imageDocid:119892131745219325,gpcid:12162648876098670305,mid:576462918082846519,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSPcAdbZDVyZOUnWoC_tTD4YSVYGcTx-emNDy9a0PXoAb5q6N2JcwIQ9UVsjJqNbWzMbp_kHwfEYBmWK1JGyhgD_fF_-Mgq38ldE8tEl4Ym6GA-Ju61_YZT",
@@ -2214,9 +2218,9 @@
    "alibaba": null
   },
   {
-   "id": "d2caa9a3c4e2",
+   "id": "1530fdbd6dfd",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Hot Kup Self-Heating Smart Mug with Optional Portable Power Base - White",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:12888931879762548753,headlineOfferDocid:12888931879762548753,imageDocid:8461228014308612006,rds:PC_727888676137795493|PROD_PC_727888676137795493,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQbSXVlo69Qz-G_i7d4CswvlGtsidjT9rhRWPG9X-aIE5pP9TUuO7WT7-o1zYkT3MQoHnTI-jsjDxnprY-iV1q4H3z63rbNuQ",
@@ -2233,9 +2237,9 @@
    "alibaba": null
   },
   {
-   "id": "d9e1f68c428a",
+   "id": "84f4fa87f83b",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Intelligent Cooling & Heating Cup IDZ016 – Smart Temperature Control | Working Temperature -10°C to 50°C (BEIGE)",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:14254434806106320368,headlineOfferDocid:14254434806106320368,imageDocid:18238330403700959940,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTnavhE0c6LqH_9lmOc8YU51msSGDyfss07fnvQzr1qP9r07umhtP0oK2HGtgfwdvvhjCyjw74-WZOHxcCOxHz5kCp4XA0MQA",
@@ -2252,9 +2256,9 @@
    "alibaba": null
   },
   {
-   "id": "79a64f5edb45",
+   "id": "1950b1219f07",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "كوب قهوة ساخن بسعة 14 اونصة من سوبسونيك، كوب سفر ذاتي التسخين مع 3 اعدادات لدرجة الحرارة، كوب حراري معزول من الستانلس ستيل بدرجة حرارة ثابتة",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:11526824430483799374,productid:9077883241484088986,headlineOfferDocid:17646415527420381685,imageDocid:8544936827812723732,gpcid:888780702331959637,mid:576462895608457274,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS5tbQuedQxEDazqeQXobN6BWBPBH0go5Ua-8cU79w4GU1TRv6909uEyx5Db0kMqLfNlwRBEi_cpMvWAB9q2-Asuai4Iq7H_OtKogZCb3XB",
@@ -2271,9 +2275,9 @@
    "alibaba": null
   },
   {
-   "id": "179fd5b7c5d9",
+   "id": "95b778617aff",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "emiGo TempMaster Smart Heated Mug, 12 oz, App Ctrl 120-144F(Black)",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:12696149876399382390,headlineOfferDocid:12696149876399382390,imageDocid:12885843167171927172,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQDjBxjC0O2-sKK-jkwmvghKnpcO7H1a89FtKexFdOXGaH46_LG0q-5ZpzCD_F_121qLKRrc03nr2eDk3pO2eL_6x554mB7TQ",
@@ -2290,9 +2294,9 @@
    "alibaba": null
   },
   {
-   "id": "02240b5f2b48",
+   "id": "3c01061eff07",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "emiGo TempMaster Smart Heated Mug, 12 oz, App Ctrl 120-144FCopper",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:17375948299215404393,headlineOfferDocid:17375948299215404393,imageDocid:15383912651715466017,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQo6LYRBfkD7vcxPx2iU2WH9QmFf8tCFrptKxsKk58KN5MFsryVhsrIkMkMNYcWqygRkeQL5Vlis7Or257mrmRu6gerLDRsAw",
@@ -2309,9 +2313,9 @@
    "alibaba": null
   },
   {
-   "id": "ee04083bf352",
+   "id": "ad29023a2fea",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO SMART mug-S3 Pro+ 14 oz coffee mug",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:13723546563693555783,productid:3225897853249489175,headlineOfferDocid:18092082161538269463,imageDocid:6488767229389606518,rds:PC_8739460513256227059|PROD_PC_8739460513256227059,gpcid:8739460513256227059,mid:576462839795472338,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTanIzJaRYWBfxZN6cQ4cRFujx6-D_b6xeXaveXOo5Oayj3yPKnqiOUJTOu7vQyAbBgGahVVBb8OL-sA2ATVuBuglVwAoPgQA",
@@ -2328,9 +2332,9 @@
    "alibaba": null
   },
   {
-   "id": "2e2cc96e0ab1",
+   "id": "2590637c4d07",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Intelligent Cooling & Heating Cup IDZ016 – Smart Temperature Control | Working Temperature -10°C to 50°C (BlACK)",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:2406533364306283666,headlineOfferDocid:2406533364306283666,imageDocid:11727476901099217866,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRhxf_EH_gvBwWeMXrJd_8s8aCzu7gFY9Gfq_-IHA-b2o1H8FX1tSgvnecVYO4Lj9YaYXkNjsMILZY5juOYfsGIMvlpNA365CqwrkKdt9sHb4oikAEiLmlfrg",
@@ -2347,9 +2351,9 @@
    "alibaba": null
   },
   {
-   "id": "0c5886353a2c",
+   "id": "1423ee8fb131",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Happiness Self-Heating Coffee Mug,12oz Temperature Control Smart Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:12455881499298717295,headlineOfferDocid:12455881499298717295,imageDocid:3553427951698325740,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQii8GkfXQFl10VeZSRlM7RwZVa5RQjOGDH4N6PoHM4LqYnKiwIeCdABHm15zn1AngNVGj45WohrjNIG5sesYCZDUJ5XNelZg",
@@ -2366,9 +2370,9 @@
    "alibaba": null
   },
   {
-   "id": "9e7c790f6ffa",
+   "id": "985895b0352b",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Happiness Self-Heating Coffee Mug,12oz Temperature Control Smart Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:15844650079693763127,headlineOfferDocid:15844650079693763127,imageDocid:3553427951698325740,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQii8GkfXQFl10VeZSRlM7RwZVa5RQjOGDH4N6PoHM4LqYnKiwIeCdABHm15zn1AngNVGj45WohrjNIG5sesYCZDUJ5XNelZg",
@@ -2385,7 +2389,7 @@
    "alibaba": null
   },
   {
-   "id": "8db9ba74c148",
+   "id": "072e0e2ff146",
    "category": "coffee",
    "site": "noon",
    "title": "Smart Thermos Coffee Cup with LED Temperature Display – Portable Travel Mug for Hot & Cold 450ml",
@@ -2404,9 +2408,9 @@
    "alibaba": null
   },
   {
-   "id": "eb4cc5662a7b",
+   "id": "61692fb3b116",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Happiness Self-Heating Coffee Mug Temperature Control Smart Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:6294415069065081053,productid:15100573170103583799,headlineOfferDocid:15894315672220764648,imageDocid:3266726689973115617,gpcid:11155671235413047419,mid:576462916362148225,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSUk6z5KhqjQUMwpjsL53h4CSIpavPE1a244QP5kbMBJ_Dhb4YO8o23JOPfPccE776PbOqiv-nclGcgcEGkKKctn8pgz94sF1MyDKRLmnWF2gAojEytBAV_PQ",
@@ -2423,9 +2427,9 @@
    "alibaba": null
   },
   {
-   "id": "b8d206cab1be",
+   "id": "863693fc70e8",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "emiGo TempMaster Smart Heated Mug, 12 oz, App Ctrl 120-144FGraphite Blue",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:371597861069124654,headlineOfferDocid:371597861069124654,imageDocid:6655374391426590166,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQNP7ej8wHnbDjZk78kSxkktSd3vW_O1MKP1rrh6Xkx4bhO57HabODm682TlljLH3ISoHv5BUcXoz_CT0aFXUJhijA9Snrs",
@@ -2442,9 +2446,9 @@
    "alibaba": null
   },
   {
-   "id": "0dadb163e096",
+   "id": "ecdb054bb63f",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Constant Temperature Heating Set Smart Ceramic Coffee Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:6640472102430436592,productid:8980875450739386898,headlineOfferDocid:15385580773557369584,imageDocid:13318852034780860140,rds:PC_5893365232741212007|PROD_PC_5893365232741212007,gpcid:5893365232741212007,mid:576462882239019506,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcS-a8LcJtp7GDbJq71ruIiSJs7dC6fQfIeaSC3zh0CA22hi4pryMm9m5zrk7sVnDJUy_zVkAbqFxwr_rxv-0vpE0ClN51GIO7gKGNggASs",
@@ -2461,9 +2465,9 @@
    "alibaba": null
   },
   {
-   "id": "bb84027aff06",
+   "id": "d2e846fb3f70",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Glowstone Smart Mug – Self-Heating Fine Bone China Coffee & Tea Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:5051886150956469453,productid:16210649354006526678,headlineOfferDocid:5377351956776732631,imageDocid:12907954257969835782,gpcid:907417837459473642,mid:576462829106771300,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcS8wD9kFI5IhtGzt5rpxycSx4bj9IcXs8n4mc_S_fyS_zGWo4p9gQUxBS1m6BklZpu3NzbwqbKiqoNyXi9U6f_1Z60wxaP7E5gf0XGctWTswDolg4giKkIK_Q",
@@ -2480,9 +2484,9 @@
    "alibaba": null
   },
   {
-   "id": "a99804423afc",
+   "id": "07a86585341e",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Smart Electric Heated Coffee Mug with Temperature Control, 5 Settings & Display, Auto Shut-Off, Fast Heating Warmer Set with Stainless Steel Coffee Mu",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:16311593061534796174,headlineOfferDocid:16311593061534796174,imageDocid:11302919966396676174,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSWAGm57ukqH6_xFQnlZQZ7A79iBtYXZ1_bxzrj6VoKZjKY0LV7GNxk84NzFaPCn0OiKLNVzndJQM0nspL4ZBuVJOG35JBr",
@@ -2499,9 +2503,9 @@
    "alibaba": null
   },
   {
-   "id": "3c246341e518",
+   "id": "7d01c7b5429b",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Prixton Tempo 300 ml Smart mug",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:4482325292398839230,productid:16950692349908351267,headlineOfferDocid:2077116152394088563,imageDocid:6670359956357070574,rds:PC_8216937118822924399|PROD_PC_8216937118822924399,gpcid:8216937118822924399,mid:576462860562755220,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcT_-0f4jtqEQG5XXdJ5pA734NdRdKvjUTQPotdQMWdw7-jbCVj5ChUPwvdVZPI6PMECPuwYZKJw9UqFed5R0kbycLUzL3JuKomOcaXEKbIUd9CMfs0BBB3_9w",
@@ -2518,9 +2522,9 @@
    "alibaba": null
   },
   {
-   "id": "eb36ed7da3c8",
+   "id": "5265d5bf3bc8",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "VSITOO SMART mug-S3 Pro+ 14 oz coffee mug",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:13723546563693555783,productid:3225897853249489175,headlineOfferDocid:2595060528434788430,imageDocid:6488767229389606518,rds:PC_8739460513256227059|PROD_PC_8739460513256227059,gpcid:8739460513256227059,mid:576462839795472338,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTanIzJaRYWBfxZN6cQ4cRFujx6-D_b6xeXaveXOo5Oayj3yPKnqiOUJTOu7vQyAbBgGahVVBb8OL-sA2ATVuBuglVwAoPgQA",
@@ -2537,9 +2541,9 @@
    "alibaba": null
   },
   {
-   "id": "6f04fb963467",
+   "id": "95f70cff5c3c",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Muggo 12 oz Self-Heating Coffee Mug, Temperature Control Travel Mug, Black Portable Heated",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:1647073778550364191,headlineOfferDocid:1647073778550364191,imageDocid:11158144180322863642,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTWSnbWp8iR2Dh16P-G4ErbZGRWvPb-9gHlQDkW2CH5TK05iXH3sfE1QTfY2IAa4waUvHhaejFsS3FE_Gb88bx4FqnO0D9OHojlEiPWsxFn",
@@ -2556,9 +2560,9 @@
    "alibaba": null
   },
   {
-   "id": "dfedf6c28b67",
+   "id": "51aea77846e7",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Kepwam Self Heating Travel Mug T3, 18oz Temperature Control Cup Leak Proof",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=productid:2042460604990666758,headlineOfferDocid:2042460604990666758,imageDocid:17910062344666929274,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQcPnDULR6aNe8ZQm6p1OTxA7ktJhVOElKnjbPHyJQBp7wf09tUqCHvxCMNtBs_BCuOpNHTFDiW8utE2pqoiKnL6q8MhS-Pmg",
@@ -2575,9 +2579,9 @@
    "alibaba": null
   },
   {
-   "id": "a939e3b7ff47",
+   "id": "a0faf713f545",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Happiness Smart Heated Coffee Mug,16oz Rechargeable Electric Self Heating Temperature Control Coffee Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:3730996655865037922,productid:11820005271565603468,headlineOfferDocid:4982927132996273693,imageDocid:1090964430183538307,gpcid:9303397694998893886,mid:576462893630356026,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTouoty8zpWiFJulhRbZTDSPkkXiUS7T1T3F-i7sz74GJy1_9RQzxxA-mOteSOPLBIL2fZGdR3spN0UbTQqsnVTLb3IY3DO",
@@ -2594,9 +2598,9 @@
    "alibaba": null
   },
   {
-   "id": "3ad7ff2a3674",
+   "id": "a59b4fb75fa9",
    "category": "coffee",
-   "site": "saudi",
+   "site": "other",
    "title": "Happiness Smart Heated Coffee Mug,16oz Rechargeable Electric Self Heating Temperature Control Coffee Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=smart coffee mug temperature control&prds=catalogid:3730996655865037922,productid:11820005271565603468,headlineOfferDocid:7625922321735114005,imageDocid:1090964430183538307,gpcid:9303397694998893886,mid:576462893630356026,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTouoty8zpWiFJulhRbZTDSPkkXiUS7T1T3F-i7sz74GJy1_9RQzxxA-mOteSOPLBIL2fZGdR3spN0UbTQqsnVTLb3IY3DO",
@@ -2613,9 +2617,9 @@
    "alibaba": null
   },
   {
-   "id": "f5be3f520519",
+   "id": "29fab06bbcbc",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Color Block Minimal Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:15816099628012675874,headlineOfferDocid:15816099628012675874,imageDocid:16122420875052046056,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRXwtr9_UGUF1FpYcDBKFNCArmBbwYv2nStj87TmlO6BdsLlyTNCdTZl4lUo-BcaBFJHA7MQTI5TA9U31K3Hjr5oaItFvdpQh5VRK9EQ39Z9TUl8PczExyuw0U",
@@ -2632,9 +2636,9 @@
    "alibaba": null
   },
   {
-   "id": "b80a730512e5",
+   "id": "ee10679e585e",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Lemon Art Mug Coffee Tea Cup Interior Ceramic Fruit Home Deco Blue Sky",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:16670880135356591102,productid:17116421378960953244,headlineOfferDocid:16052155972877111340,imageDocid:2109201294957951211,gpcid:2152818284546804636,mid:576462530290452122,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTuVxQylMwbQzSn_VJEA0n3oIVMD-1KhBeqHz9NRKDCp-YkIX6gq76_RXfiu_VDlnq8eCmDm8TqzWPJriehAE1MA4Ym0dvpJ-ujQ8pLmVI",
@@ -2651,9 +2655,9 @@
    "alibaba": null
   },
   {
-   "id": "542d6b2fafde",
+   "id": "7422ef1812b5",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Oscardo James Jacko Tree of Life Porcelain Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:3363581368645864901,productid:16982964227562505312,headlineOfferDocid:56821142844959971,imageDocid:14634197883536713366,gpcid:2271870541432535687,mid:576462507684500614,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcR4_AW5IhpRE2xXn1FoRCknvN60OEU9Of_XYmcdTrTW5bFk_8CXG_3vm02TypnZrygicIHPua88m7H1TTXyEo0kDW2Dtt4hbwE0q0PTblZR3HQE8szGnYT6UA",
@@ -2670,9 +2674,9 @@
    "alibaba": null
   },
   {
-   "id": "7cc44e261498",
+   "id": "91ab254343ea",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Villeroy & Boch Statement Mug But First Coffee 11.5 x 8 x 10.5 cm",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:11349590701378740022,productid:8552461877162322765,headlineOfferDocid:1872466387322048700,imageDocid:9019370434670001620,rds:PC_8442629529439223731|PROD_PC_8442629529439223731,gpcid:8442629529439223731,mid:576462919375072708,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcR3oNLC4Ue5pdGiqD76z9pg79DNwfZOL1_QgxIa_ogHoVmFLfoR8lYBw1hbgUEq51QWUPN173fa6PL_u_SkiQgUaiB6j5eL8L6uZW2B8gLrvmVGZplfPR9r__w",
@@ -2689,7 +2693,7 @@
    "alibaba": null
   },
   {
-   "id": "45c8e5d31aca",
+   "id": "2b8b71cabe69",
    "category": "ceramic",
    "site": "amazon",
    "title": "كوب قهوة عصري من السيراميك من ماريا هومز، كوب شاي اصفر شاحب انيق بلمسة نهائية غير لامعة، كوب بورسلين بسيط للمقهى مع مقبض مريح للشرب",
@@ -2708,9 +2712,9 @@
    "alibaba": null
   },
   {
-   "id": "c659040f8cdf",
+   "id": "a7a116b18ed0",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Jars Céramistes Dashi Ceramic Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:4500402157378698402,productid:15080650573527995509,headlineOfferDocid:10516781865230315240,imageDocid:4740439796914081142,gpcid:15352549261645470841,mid:576462917370089421,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcQLuljOgDPvu1Ksvb2XeRwcCx_CDUt6m34bG64pj69z61KpDRr3US0bINot1gzw0Q_ndBTPLQqJb012hNyIstDcFGTMLaPY4QsDvzwYcMNgXJjp8G2od_i5tg",
@@ -2727,7 +2731,7 @@
    "alibaba": null
   },
   {
-   "id": "579c324a250e",
+   "id": "6839c61a2ccb",
    "category": "ceramic",
    "site": "amazon",
    "title": "كوتاني كوب قهوة ياكي صني بليس",
@@ -2746,9 +2750,9 @@
    "alibaba": null
   },
   {
-   "id": "07667c236ef3",
+   "id": "3899c5820e5e",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "كوب IKAPE Ceramic Latte Cup سعة 300ml أكواب قهوة لاتيه, blue / 300ml",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:11142319878425054877,headlineOfferDocid:11142319878425054877,imageDocid:14121688408783828245,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ8B1SM-VsM-QnEx_Hsax0wBCLBtVecqo4_W07JIBeeQ1_eqr01wxpiWU18H0xnINR8ROlwp7wl1v_QXjmF0BnJGxmch2_dS3SPj4gBcdkKHbta5U3MrFgp",
@@ -2765,9 +2769,9 @@
    "alibaba": null
   },
   {
-   "id": "58f47c561bb8",
+   "id": "45e280f3ea31",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "1pcs 200ml cofffee cup stoneware creative vintage cramic cup cup cup cup cup cup water water revared 200 مل",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:12522890266113053516,productid:11874942944970501421,headlineOfferDocid:15335349405595261407,imageDocid:18256473189866548190,gpcid:680160266088978859,mid:576462896433221421,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSqZAmakdZly25s5jBb28M26t4dNV9dgz6AG4QXZnXna6ovvKiiBxXFsBzWQBORgHBGblyYTPjtiEaVDLziICSFZGPULHk84SL3rmxUcpCuezjK9zt3yW-UGQ",
@@ -2784,9 +2788,9 @@
    "alibaba": null
   },
   {
-   "id": "4b176ae79e10",
+   "id": "0da19caee55f",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Slim Ceramic Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:968312912458549684,productid:8442791404903742334,headlineOfferDocid:12215189674181292893,imageDocid:10261754092586096313,gpcid:17657362089872916447,mid:576462914505600574,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcT02mPh8n7gp7773QQWGGZSnYE1NmlTfPdDpmhv3Mp45Rs_R9HH6aC9xh_xLeWsWF11OcJ-0qBRisywUWoSEvsp8SXeMMung74orsgkD5nGrWriduZSoYsmsg",
@@ -2803,9 +2807,9 @@
    "alibaba": null
   },
   {
-   "id": "cb56e4cfeaba",
+   "id": "2cd4d570a516",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Sitges Tilewave Mosaic Mug Globally Inspired Ceramic Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:1604123601836738432,productid:2056226998201771364,headlineOfferDocid:17490178436071657431,imageDocid:8869507743003052026,gpcid:17388005810720831099,mid:576462873287921885,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSHM8n08z_zFqqu5_dUdMcBk3j2pCG6wLdhznPV-YhRhYwia5S22Y8m5p-un0OJzEpZorL8cAff3g0KaXndh8IgTFu--4jtu2RQmmidC6DY41m_Rk3dygmEoHc",
@@ -2822,9 +2826,9 @@
    "alibaba": null
   },
   {
-   "id": "ba12baf3bd33",
+   "id": "e3e682fcefca",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "كوب مرجان الفاخر 180 مل | CUP CERAMIC",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:2260228598904250584,headlineOfferDocid:2260228598904250584,imageDocid:10717370422979392586,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcRQHLAO-OVppvsjg40sC_5Z5v0t-ywxXl6_2abqf8HD9QLIRJn5kzRQYiQkujJr-8Pd-votcyfr0ib9O2Au-nQS_JZNcILtzabyY9uXDK5wSApJQMUsvhSLrQ",
@@ -2841,9 +2845,9 @@
    "alibaba": null
   },
   {
-   "id": "c8bcbd8666b9",
+   "id": "bd4b546bf481",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Phantom Coffee Cup in Porcelain",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:5227361330163430887,productid:12626594189176157350,headlineOfferDocid:1342178236651768580,imageDocid:5597622370051055736,gpcid:11079245328332877785,mid:576462531185967834,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTl3QD-mW35IiJQKfQpuS_YIncA3TCsdIOv-eOIEWSsVyIoPeq65rpVmdWlCoYANZMwsm-_6eusiMjfW6i_UbavZMZ6dPh3x8SGBvl6pc2_NYD0F4Ny8qmPHQ",
@@ -2860,9 +2864,9 @@
    "alibaba": null
   },
   {
-   "id": "5e52501f7a71",
+   "id": "93ae3ebec3d7",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Buddha Mood 74377 Iridescent Ceramic Coffee Mug Tea Cup Blue Sky",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:10247507025767558433,productid:14230353001767595331,headlineOfferDocid:1314084861253945591,imageDocid:4111517118657834122,gpcid:4785042493338136543,mid:576462623369747520,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcTAnkf0fAqfnGsx4CunGmRz0mcWJsir0DrA82o_FOaX7MMubnERgnuGb1Ssh-o7O9TDGXap-Dx8zxN5s_4K0_yP9yKtNIfF86A98tS-EBiH6uJtDj6DhOY5EQ",
@@ -2879,9 +2883,9 @@
    "alibaba": null
   },
   {
-   "id": "7dea5a971d1e",
+   "id": "0b13ab66d633",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Typographic Mint Ceramic Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:3640562788348130667,headlineOfferDocid:3640562788348130667,imageDocid:11168482041046412342,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSzsvmcB0Rs5JPlTX9lL3LA6jOP07ZALgz6CwzI9d_JiiNPgrL6jFTBCKu9jlG0pq5-UNa1xnm0pVynpN2uyB9e9ze52cttreobu_7ZqAZ8HFMvsRVhba9SPHQ",
@@ -2898,9 +2902,9 @@
    "alibaba": null
   },
   {
-   "id": "24042c151769",
+   "id": "19ac4ee05d13",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Elke Lucas Carved Mug | Cream",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:14678522931697949013,productid:1138038352974792631,headlineOfferDocid:15749351776759682298,imageDocid:1910236611493169473,rds:PC_13529146452462707475|PROD_PC_13529146452462707475,gpcid:13529146452462707475,mid:576462895434681987,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRWeuiteMY2NKaklSk6cdP1BUizbB2KHt2S_Gd_lUqiKY4lqoF2s1Hb8OuvuJG48OifluyyExgUXtL-VYxz23Vom7j4ihcb3omVevfFDNqY0YWkzTnA8fhQ5_o",
@@ -2917,9 +2921,9 @@
    "alibaba": null
   },
   {
-   "id": "7e5a8ed08af9",
+   "id": "94c85e7b13e0",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "City Sketch Ceramic Coffee Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:14724107124983777161,productid:10458167728438993569,headlineOfferDocid:16992268693961889573,imageDocid:15013983242419843987,gpcid:13131246262067182001,mid:576462575680995561,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcTKgTq5jRaq3gNFdupwrgIzHyNkSMA7qgGalLZsx0Y-t1F7iTe8To2NQeN51Vrz7Ty3I_WFtUjc-aJDIYWma-jrZ59YlRRdH4zDK1erd2_n",
@@ -2936,9 +2940,9 @@
    "alibaba": null
   },
   {
-   "id": "9aebb48376d7",
+   "id": "04d9585b103c",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Ceramic Coffee Cups",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:13159983835023294235,productid:2538147412779985483,headlineOfferDocid:10502981959966219512,imageDocid:4386888601976073796,rds:PC_14293879811969651864|PROD_PC_14293879811969651864,gpcid:14293879811969651864,mid:576462820651413605,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcTKWh6Z0lCIZtjjU-dPJ_2a3FSeJ9j8MQho3EKhRBfSu0PttOORRmBgTDeOUd82HQFN19LZQDNtMbtgD572bUa1H_oPmpW526pmkss6i5T9S1h2VCNhn_QqGAo",
@@ -2955,9 +2959,9 @@
    "alibaba": null
   },
   {
-   "id": "4090c791ab76",
+   "id": "2dd37a77d71b",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Paperproducts Design 13.5 oz. Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:11358424238558673603,productid:13484642520834712064,headlineOfferDocid:17707492820210060001,imageDocid:7927064495545262337,gpcid:4384203946269822151,mid:576462575950937221,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQ0eaIo8p2XcRCV7tTDeDK1LqtLTLiw3ToHlGUqiziBISk8uIZeHPeUWZqZoHvu3Glm8-KaoEkj6Q_80sSR6w9gn4gCYccdIDYB-yGtcIbkW9AvmZnoSTev",
@@ -2974,9 +2978,9 @@
    "alibaba": null
   },
   {
-   "id": "a9b04e5dd969",
+   "id": "58916ff89803",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Vitra Coffee Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:7354391020816994163,productid:9301177280402380544,headlineOfferDocid:15030607273711864294,imageDocid:5286529041177544321,gpcid:14774716747545881818,mid:576462349096756687,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcSTk8mmD5Q8SErV-t0Ytk7Av4jxoCwC_KDwQb7Tu_NMViFaIyB2FMFvoTExOw8XTZoHljCA7niRl9ZOvSx-zwimPmcYVYeuHq3ysZw5aEN2T6ot9t_-yRsOyHI",
@@ -2993,9 +2997,9 @@
    "alibaba": null
   },
   {
-   "id": "830197085791",
+   "id": "872fee9192a0",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Perfect 330 ml Coffee Mugs – Stylish Ceramic for Every Home",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:5656380092532437169,productid:14073712501147487414,headlineOfferDocid:15903095301693580239,imageDocid:15186534541972588377,gpcid:12746542576572314904,mid:576462581520794722,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcQePqizQ9qO3utgXtn_T_78PMCVkIx9K4JcykZcB8PyTGTUFFSJiVebnPVYw2c6zKyp9IMd4B0-t5BvpCo7cUAF-ntX-uHFIf3ljfIuAydPUCHZd8ZIyaXeCg",
@@ -3012,9 +3016,9 @@
    "alibaba": null
   },
   {
-   "id": "8f5732d2f024",
+   "id": "b1b54761d87a",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "ALGHAFA Emirati Women Coffee Cup – Arabic Coffee Cup with Cultural Quote – Premium Ceramic Cup",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:6711354828140496010,headlineOfferDocid:6711354828140496010,imageDocid:6366810938563061824,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRWRYdFXFvn_zyoJgUf7_ow8CAfbYsAJ3ZSOhC9l6mWvC4vcfFh5T6cfXLhLpFGW1hHg0rM6UQ2oHroEWmaGnBvwt0cY7KxEFSTmXPh0q7tqWLaR2mk8MenqQ",
@@ -3031,9 +3035,9 @@
    "alibaba": null
   },
   {
-   "id": "292ea0b1659c",
+   "id": "1253e098e661",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "طقم كوب سيراميك مع صحن مودرن سعة 200 مل – فنجان قهوة وشاي أسود مطفي فاخر",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:13755922336312719172,headlineOfferDocid:13755922336312719172,imageDocid:7425855292998655941,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn1.gstatic.com/shopping?q=tbn:ANd9GcRSDXzlEiIzeXP6IIrNSxqcD_XTQec1qdXTuVXTeUlUhKyH8fJYzo_ozX9h3RYaX6UbOtLUdV93QWW_baz2n2r8OVPrvPa4QSBl-fupX_kM",
@@ -3050,9 +3054,9 @@
    "alibaba": null
   },
   {
-   "id": "1d3faabc0e2c",
+   "id": "bcd38e7afc1d",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Ampersand Coffee, ceramic mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:11777956758401165107,headlineOfferDocid:11777956758401165107,imageDocid:8857077787691605412,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcRDoFJaIQd5G8-1Fl5_Vjml0C0A3R1_GO4_fXLhK5cvae81_DIsL8E9UbsienO_ZyRVpPsTvm8HT_zLljNZW9Fdu2AuE2GDV99c9x-OnK6RyblAe1ZJJGU-f3c",
@@ -3069,9 +3073,9 @@
    "alibaba": null
   },
   {
-   "id": "9f8c87696162",
+   "id": "8b6d7ac0952a",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Hilda Carr Dipped Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:6888919617878844184,productid:13335889163129171172,headlineOfferDocid:2638708593970658600,imageDocid:2132285535024725228,rds:PC_15522322253602042893|PROD_PC_15522322253602042893,gpcid:15522322253602042893,mid:576462567967281149,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcSsLwzulkdJPGnuIrpDsxMldQyeQ-IwUxf5Qt5AT5ungcwww7a7uUrFsYOsFZ1vOcq5IO9FOTMHmzg3oo59ZEgQz9SicTKcR-CFwaucnjper_OurGn93xLNedf6",
@@ -3088,9 +3092,9 @@
    "alibaba": null
   },
   {
-   "id": "2c2bf73f38d9",
+   "id": "0f30b124e839",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "L'Objet Terra Mug",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:3889477921024731193,productid:15474000216074988109,headlineOfferDocid:1016310696675380516,imageDocid:14963273083873767114,gpcid:6755976333098123941,mid:576462581552617554,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn2.gstatic.com/shopping?q=tbn:ANd9GcSlk2QzvLzORjYlBDJQlwNTvaBNUKQ10pePyZZOWchMC-Px1tBDV5fPQgXXr5LoN_Y2_MYB2R_XEXP3ko2aFN2yWtV1KeFzRpb6FyqMKjCd74rCH3jXXeZJhCZn",
@@ -3107,9 +3111,9 @@
    "alibaba": null
   },
   {
-   "id": "58fafd748b86",
+   "id": "f4be608ce921",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Cadaqués Bohemian Mosaic Mug Globally Inspired Ceramic Mug Black",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=catalogid:2037937024184036643,productid:18346341769781105209,headlineOfferDocid:11293927455811468389,imageDocid:5348324517291369024,gpcid:16421347701695816169,mid:576462874649076616,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn0.gstatic.com/shopping?q=tbn:ANd9GcQhmEqeiIGwTJAbvtARk3v-UOYJ87o3huaIU4jJOPipzhfPnUVgrifDCF_vTXZIt2Xis1BB04Pyp_qDJa1fDooP24itSubClmjI1A6GMi19YVlIFsxUkNOHNuY",
@@ -3126,9 +3130,9 @@
    "alibaba": null
   },
   {
-   "id": "f1f62b17a54a",
+   "id": "dd783d03d591",
    "category": "ceramic",
-   "site": "saudi",
+   "site": "other",
    "title": "Whimsical Cat Ceramic Mug | Premium Quality Pink / 301–400 ml",
    "url": "https://www.google.com/search?ibp=oshop&q=aesthetic ceramic coffee cup&prds=productid:10182918193787251448,headlineOfferDocid:10182918193787251448,imageDocid:15309260554137181879,pvt:hg&hl=ar&gl=sa&udm=28",
    "image": "https://encrypted-tbn3.gstatic.com/shopping?q=tbn:ANd9GcQlq0b3rbJa-w5d-fDx8x6x-UFogE8UqqzuUiQOC0Mz9SIbDw3U_GCruv3lm4opwvcLOVrt_gmWNtk04u27NTkV05UfKdmx4auoa6h8a54BXBpOxFYf3C0_zw",
